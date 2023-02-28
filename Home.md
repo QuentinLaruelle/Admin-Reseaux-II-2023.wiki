@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 Bienvenue dans le wiki de notre projet d'admin réseaux II pour l'année 2023. Les participants de ce groupe sont Emilien Perremans, Martin Charlier et Quentin Laruelle.
 
 ## Répartition des tâches
