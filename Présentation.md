@@ -6,4 +6,4 @@ Bienvenue dans le wiki de notre projet d'admin réseaux II pour l'année 2023. L
  
 [L'analyse du service web](https://github.com/QuentinLaruelle/Admin-Reseaux-II-2023/wiki/Analyse-service-web) est prise en charge par Emilien Perremans. 
  
-[L'analyse du service web](https://github.com/QuentinLaruelle/Admin-Reseaux-II-2023/wiki/Analyse-service-mail) est prise en charge par Martin Charlier.
+[L'analyse du service mail](https://github.com/QuentinLaruelle/Admin-Reseaux-II-2023/wiki/Analyse-service-mail) est prise en charge par Martin Charlier.
