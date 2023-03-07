@@ -31,13 +31,14 @@ Nous avons choisi la technologie Azur container instances après analyse des dif
 -D'un point de vue plus pratique: Azure nous propose une offre de départ avec 200$ d'offert. En tant qu'étudiants nos moyens sont limités et il est toujours préférable de pouvoir bénéficier d'un service complet et puissant gratuitement.  
 -Un autre critère qui est aussi important est le fait que tous les services Azure sont la propriété de Microsoft, un entreprise qui s'inscrit dans une démarche de développement durable. Voici [le bilan de développement durable de microsoft.](https://news.microsoft.com/fr-fr/2022/03/10/microsoft-publie-son-bilan-developpement-durable-2021-et-presente-de-nouveaux-principes-de-collaboration-avec-le-secteur-de-lenergie/) .
 
-
 ## Synthèse de la solution finale et de son architecture
 Finalement, nous avons choisi d'utiliser la suite Microsoft Azure pour sa documentation, sa compatibilité avec nos services, sa gratuité et l'implication de l'entreprise Microsoft dans le développement durable. 
+
 ## Bibliographie
 https://news.microsoft.com/fr-fr/2022/03/10/microsoft-publie-son-bilan-developpement-durable-2021-et-presente-de-nouveaux-principes-de-collaboration-avec-le-secteur-de-lenergie/ le bilan de développement, consulté le 3/6/2023.  
 https://docs.docker.com/cloud/aci-integration/ starter pour l'utilisation de ACI, consulté le 6/03/2023.  
 https://devcenter.heroku.com/articles/container-registry-and-runtime Guide de démarrage Heroku, consulté le 6/03/2023.  
 https://education.github.com/pack?sort=popularity&tag=Cloud student developper pack Github, consulté le 6/03/2023.  
 https://docs.github.com/fr/get-started/onboarding/getting-started-with-github-enterprise-cloud. guide de démarrage github entreprise cloud, consulté le 6/03/2023  
-https://www.ovhcloud.com/fr/vps/compare/?at_medium=sl&at_platform=google&at_campaign=AdWords&at_creation=FR%20-%20OPL%20-%20S%20-%20VPS%20-%20Defensive%20-%20NEW(01-%20VPS)&at_variant=625087428151&at_network=search&at_term=vps%20ovh&gclid=CjwKCAiA3pugBhAwEiwAWFzwdezYCqYBnQ1XSxZzsNCQAGP5-rWoSNfw0rO57BKRkCOphlSjopbZUBoCWvEQAvD_BwE comparatif des offres OVH, consulté le 6/03/2023
+https://www.ovhcloud.com/fr/vps/compare/?at_medium=sl&at_platform=google&at_campaign=AdWords&at_creation=FR%20-%20OPL%20-%20S%20-%20VPS%20-%20Defensive%20-%20NEW(01-%20VPS)&at_variant=625087428151&at_network=search&at_term=vps%20ovh&gclid=CjwKCAiA3pugBhAwEiwAWFzwdezYCqYBnQ1XSxZzsNCQAGP5-rWoSNfw0rO57BKRkCOphlSjopbZUBoCWvEQAvD_BwE comparatif des offres OVH, consulté le 6/03/2023  
+https://blog.back4app.com/heroku-vs-azure/ comparatif Heroku vs Azure, consulté le 7/03/2023
