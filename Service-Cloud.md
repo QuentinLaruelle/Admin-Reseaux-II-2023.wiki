@@ -59,7 +59,7 @@ Nous avons décidé d'utiliser github entreprise Cloud. Voici quelques points qu
 Nous avons décidé d'utiliser Github Cloud Entreprise car c'est l'offre la plus avantageuse au niveau économique et aussi au niveau de la compatibilité avec les différents langages de programations. Sa documentation et notoriété ont aussi été des facteurs décisifs dans le choix de cette solution.
 
 ## Bibliographie
-- https://news.microsoft.com/fr-fr/2022/03/10/microsoft-publie-son-bilan-developpement-durable-2021-et-presente-de-nouveaux-principes-de-collaboration-avec-le-secteur-de-lenergie/ le bilan de développement, consulté le 3/6/2023.  
+- https://news.microsoft.com/fr-fr/2022/03/10/microsoft-publie-son-bilan-developpement-durable-2021-et-presente-de-nouveaux-principes-de-collaboration-avec-le-secteur-de-lenergie/ le bilan de développement durable microsoft, consulté le 3/6/2023.  
 - https://docs.docker.com/cloud/aci-integration/ starter pour l'utilisation de ACI, consulté le 6/03/2023.  
 - https://devcenter.heroku.com/articles/container-registry-and-runtime Guide de démarrage Heroku, consulté le 6/03/2023.  
 - https://education.github.com/pack?sort=popularity&tag=Cloud student developper pack Github, consulté le 6/03/2023.  
