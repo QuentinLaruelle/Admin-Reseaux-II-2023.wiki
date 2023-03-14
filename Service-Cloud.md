@@ -27,7 +27,7 @@ Nous avons plusieurs solutions proposées sur le marché comme le cloud Azure et
 4. VPS OVHcloud.  
 ### Comparaison  
 [X] : oui  
-[] : non  
+[ ] : non  
 | Critères | Microsoft Azure | Heroku | github entreprise cloud | VPS OVHcloud |
 | -------- | --------------- | ------ | ----------------------- | ------------ |
 | Prix | + de 300€ |5€/mois => 250€/mois|gratuit compte étudiant|4,2€/mois => 38.09€/mois|
