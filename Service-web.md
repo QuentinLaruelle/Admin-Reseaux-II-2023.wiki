@@ -1,38 +1,37 @@
 # Analyse service web
 
 ## Identification des besoins fonctionnels pour les services web demander
- - WoodyToys a besoin d'un service web interne pour gérer la gestion interne (ERP)
- - WoodyToys a besoin d'un service web externe qui peut gérer deux pages web l'un pour le mise en vue des produit en vente (www.woodytoys.be) et l'autre pour que les vendeurs puissent introduire leurs produit (b2b.woodytoys.be)
+- WoodyToys a besoin d'un service web interne pour gérer la gestion interne (ERP).
+- WoodyToys a besoin d'un service web externe qui peut gérer deux pages web l'un pour le mise en vue des produit en vente (www.woodytoys.be) et l'autre pour que les vendeurs puissent introduire leurs produit (b2b.woodytoys.be).
 
 ## Identification des besoins techniques
 
- - le site vitrine (www.woodytoys.be) doit être en HTML/CSS
- - les site dynamiques (b2b.woodytoys.be),(www.woodytoys.be) doit être en PHP/MySQL
- - le site interne dois pouvoir supporter chaque technologies demander 
-### Fonctionnels
+- le site vitrine (www.woodytoys.be) doit être en HTML/CSS.
+- les site dynamiques (b2b.woodytoys.be),(www.woodytoys.be) doit être en PHP/MySQL.
+- le site interne (ERP) dois pouvoir supporter chaque technologies demander.
+- Une base de donner (MariaDB) commune pour chaque services est demander et qui peut supporter chaque technologies site plus haut.
 
-Le client a besoin de 3 services Web
-1.	[www.woodytoys.be](http://www.woodytoys.be/) : site publique avec tout les produit mise en vente.
-2.	b2b.woodytoys.be : site dédier au revendeur.
-3.	Site internet dédier à la gestion ERP.
-## Techniques
+## Choix architectural
 
-Serveur pour stocker et faire tourner les 3 code sources de ces trois sites 
-Serveur compatible avec HTML/CSS et PHP/MySQL
-[www.woodytoys.be](http://www.woodytoys.be/) doit être en HTML/CSS pour le bon fonctionnement du site vitrine
-b2b.woodytoys.be et le site de gestions doivent tout les deux être en PHP/MySQL
-Utilisation d’une base de données : cette base de données est une base de données commune pour tout les services web demandée
+### schéma réseau
 
-## Choix de l’architecture
-![image](https://user-images.githubusercontent.com/64018946/223447348-4fbf5b17-3abb-4f01-bdd1-c6bdbec14c85.png)
+![image](https://user-images.githubusercontent.com/64018946/225296685-8ea0c6bf-e8bc-4cd0-a604-a033ae2a0dc5.png)
 
-## Choix du logiciel
-1.	Base de données maria DB : connues, documenté, très grande compatibilité, base de données fiable pour tout stockage
-2.	Docker : pour la création de conteneur, seule technologie vue en cours et obliger par les consignes 
-3.	Utilisation de proxy pour protéger l’utilisateur du site et évite que l’utilisateur soi en relation directe avec le server
+### Nous avons choisi ce schéma réseau pour pouvoir répondre au mieux aux consignes du projet. Nous isolons l'espace de travail local et cloud d'Internet avec un pare-feu pour sécuriser au mieux l'environnement de travail des employés et l'entreprise WoodyToys. La base de données est isolée pour augmenter sa sécurisation et éviter le plus possible qu'elle ne soit victime d'une attaque. Nous avons aussi divisé en 2 partie le web pour bien faire la distinction entre le service interne et le service externe.
 
-## Critère de choix 
-1.	Open source
-2.	Très grande documentation et communauté (facilite l’aide en cas de problèmes)
-3.	Compatibilité presque infinie avec les technologies 
-4.	Protection des utilisateurs 
+## Proposition et détail des solution web
+
+### Critère et besoin du client 
+
+- Il nous faut un service interne (public).
+- Il nous faut un service externe (interne).
+- Il nous faut un SGBDR commun. 
+- Il nous faut un site proof of concept composé de pages web très simples qui utilise les technologies dit plus haut. 
+
+### Comparaison
+
+
+| Critères | Maria DB | MySQL | Oracle | Microsoft SQL | MongoDB |
+|----------|----------|-------|--------|---------------|---------|
+| Prix     | Open source (gratuit)
+
