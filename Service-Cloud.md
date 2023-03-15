@@ -33,9 +33,9 @@ Nous avons plusieurs solutions proposées sur le marché comme le cloud Azure et
 | Prix | + de 300€ |5€/mois => 250€/mois|gratuit compte étudiant|4,2€/mois => 38.09€/mois|
 |Localisation des serveurs|Australia, Brazil, Canada, China, France, Germany, India, Norway, Singapore, South Africa, South Korea, Switzerland, United Arab Emirates, United Kingdom, United States| Europe et Etats-Unis| Europe, Asie, Afrique, Amérique Sud et Nord, Australie|Australia, Canada, France, Germany, Poland, Singapore, United Kingdom|
 |Nombres de datacenters|42|pas communiqué|pas communiqué| 33|
-|Hébergement mutualisé|X|X|X|X|
+|Hébergement mutualisé|✔|✔|✔|✔|
 |Documentation| Abondante, facile d'accès, détaillée| Détaillée, suffisante, peu facile d'accès(complexité)| Abondante, facile d'acccès(nombreux tutos et mises en relation), détaillée| Détaillée, moins accessible(nombreux blogs mais pas de centralisation efficace), abondante|
-|Volonté envers le développement durable|X|X|X|X|
+|Volonté envers le développement durable|✔|✔|✔|✔|
 |Plateforme de déploiement | Windows, Linux | Linux | Windows, Linux | Linux|
 |Langages de programmation pris en charge | .NET, Java, Python, Ruby, Node.js, PHP, etc. | Node.js, Ruby, Java, Python, Scala, Clojure, etc. | Tous les langages de programmation | Tous les langages de programmation|
 |Interface utilisateur | Portail web, interface en ligne de commande (CLI) | Interface web | Interface web, API RESTful, interface en ligne de commande (CLI) | Interface web|
