@@ -4,7 +4,7 @@
  - WoodyToys a besoin d'un service web interne pour gérer la gestion interne (ERP)
  - WoodyToys a besoin d'un service web externe qui peut gérer deux pages web l'un pour le mise en vue des produit en vente (www.woodytoys.be) et l'autre pour que les vendeurs puissent introduire leurs produit (b2b.woodytoys.be)
 
-##Identification des besoins techniques
+## Identification des besoins techniques
 
  - le site vitrine (www.woodytoys.be) doit être en HTML/CSS
  - les site dynamiques (b2b.woodytoys.be),(www.woodytoys.be) doit être en PHP/MySQL
