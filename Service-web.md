@@ -34,5 +34,5 @@
 | Critères | Maria DB              | MySQL                 | Oracle                                                          | Microsoft SQL | MongoDB |
 |----------|-----------------------|-----------------------|-----------------------------------------------------------------|---------------|---------|
 | Prix     | Open source (gratuit) | Open source (gratuit) | Gratuit pour version standard puis payer pour plus de fonctions | édition Express gratuite ensuite payant pour plus de fonctionnalités| Open source (gratuit) |
-| Documentation |
+| Documentation | La documentation est organisée, Abondante, facile à comprendre |
 
