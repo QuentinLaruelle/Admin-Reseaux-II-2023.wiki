@@ -59,18 +59,18 @@ Nous avons décidé d'utiliser github entreprise Cloud. Voici quelques points qu
 Nous avons décidé d'utiliser Github Cloud Entreprise car c'est l'offre la plus avantageuse au niveau économique et aussi au niveau de la compatibilité avec les différents langages de programations. Sa documentation et notoriété ont aussi été des facteurs décisifs dans le choix de cette solution.
 
 ## Bibliographie
-- https://news.microsoft.com/fr-fr/2022/03/10/microsoft-publie-son-bilan-developpement-durable-2021-et-presente-de-nouveaux-principes-de-collaboration-avec-le-secteur-de-lenergie/ le bilan de développement durable microsoft, consulté le 3/6/2023.  
-- https://docs.docker.com/cloud/aci-integration/ starter pour l'utilisation de ACI, consulté le 6/03/2023.  
-- https://devcenter.heroku.com/articles/container-registry-and-runtime Guide de démarrage Heroku, consulté le 6/03/2023.  
-- https://education.github.com/pack?sort=popularity&tag=Cloud student developper pack Github, consulté le 6/03/2023.  
-- https://docs.github.com/fr/get-started/onboarding/getting-started-with-github-enterprise-cloud. guide de démarrage github entreprise cloud, consulté le 6/03/2023  
-- https://www.ovhcloud.com/fr/vps/compare/?at_medium=sl&at_platform=google&at_campaign=AdWords&at_creation=FR%20-%20OPL%20-%20S%20-%20VPS%20-%20Defensive%20-%20NEW(01-%20VPS)&at_variant=625087428151&at_network=search&at_term=vps%20ovh&gclid=CjwKCAiA3pugBhAwEiwAWFzwdezYCqYBnQ1XSxZzsNCQAGP5-rWoSNfw0rO57BKRkCOphlSjopbZUBoCWvEQAvD_BwE comparatif des offres OVH, consulté le 6/03/2023  
-- https://blog.back4app.com/heroku-vs-azure/ comparatif Heroku vs Azure, consulté le 7/03/2023  
-- https://www.vpsbenchmarks.com/compare/azure_vs_ovhcloud comparatif azure vs ovhcloud consulté le 13/03/2023  
-- https://www.ovhcloud.com/fr/vps/?at_medium=sl&at_platform=google&at_campaign=AdWords&at_creation=FR%20-%20OPL%20-%20S%20-%20VPS%20-%20Defensive%20-%20NEW(01-%20VPS)&at_variant=625087428223&at_network=search&at_term=serveur%20vps%20ovh&gclid=Cj0KCQjwtsCgBhDEARIsAE7RYh2ue_ZnzVkYPhGmhp_Y1O82fmw_gH5PKryqiqt87Rm_FmTzF8CQJOYaAtlPEALw_wcB pricing vps ovhCloud consulté le 13/03/2023  
-- https://www.openhost-network.com/blog/regions-azure-france-cloud-microsoft/#:~:text=Les%20Datacenters%20Azure%20Microsoft%20sont,42%20dans%20le%20monde%20entier. nombre de datacenter Azure consulté le 13/03/2023  
-- https://www.ovhcloud.com/fr/datacenters-ovhcloud/ nbr datacenters vps ovhcloud consulté le 13/03/2023  
-- https://ka-generate-pdf.herokuapp.com/?slug=nest-fondation-collective&lang=fr&rating=ratings engagements développement durable Heroku consulté le 13/03/2023  
-- https://github.com/supertanuki/numeriqueEcoResponsable engagement développement durable github consulté le 13/03/2023  
-- https://corporate.ovhcloud.com/fr/sustainability/environment/ engagement OVH sur le dévelopement durable consulté le 13/03/2023  
-- https://azure.microsoft.com/fr-fr/explore/security/ sécurité microsoft Azure consulté le 13/03/2023
+- https://news.microsoft.com/fr-fr/2022/03/10/microsoft-publie-son-bilan-developpement-durable-2021-et-presente-de-nouveaux-principes-de-collaboration-avec-le-secteur-de-lenergie/, le bilan de développement durable microsoft, consulté le 3/6/2023.  
+- https://docs.docker.com/cloud/aci-integration/, starter pour l'utilisation de ACI, consulté le 6/03/2023.  
+- https://devcenter.heroku.com/articles/container-registry-and-runtime, Guide de démarrage Heroku, consulté le 6/03/2023.  
+- https://education.github.com/pack?sort=popularity&tag=Cloud, student developper pack Github, consulté le 6/03/2023.  
+- https://docs.github.com/fr/get-started/onboarding/getting-started-with-github-enterprise-cloud, guide de démarrage github entreprise cloud, consulté le 6/03/2023  
+- https://www.ovhcloud.com/fr/vps/compare/?at_medium=sl&at_platform=google&at_campaign=AdWords&at_creation=FR%20-%20OPL%20-%20S%20-%20VPS%20-%20Defensive%20-%20NEW(01-%20VPS)&at_variant=625087428151&at_network=search&at_term=vps%20ovh&gclid=CjwKCAiA3pugBhAwEiwAWFzwdezYCqYBnQ1XSxZzsNCQAGP5-rWoSNfw0rO57BKRkCOphlSjopbZUBoCWvEQAvD_BwE, comparatif des offres OVH, consulté le 6/03/2023  
+- https://blog.back4app.com/heroku-vs-azure/, comparatif Heroku vs Azure, consulté le 7/03/2023  
+- https://www.vpsbenchmarks.com/compare/azure_vs_ovhcloud comparatif, azure vs ovhcloud consulté le 13/03/2023  
+- https://www.ovhcloud.com/fr/vps/?at_medium=sl&at_platform=google&at_campaign=AdWords&at_creation=FR%20-%20OPL%20-%20S%20-%20VPS%20-%20Defensive%20-%20NEW(01-%20VPS)&at_variant=625087428223&at_network=search&at_term=serveur%20vps%20ovh&gclid=Cj0KCQjwtsCgBhDEARIsAE7RYh2ue_ZnzVkYPhGmhp_Y1O82fmw_gH5PKryqiqt87Rm_FmTzF8CQJOYaAtlPEALw_wcB, pricing vps ovhCloud, consulté le 13/03/2023  
+- https://www.openhost-network.com/blog/regions-azure-france-cloud-microsoft/#:~:text=Les%20Datacenters%20Azure%20Microsoft%20sont,42%20dans%20le%20monde%20entier, nombre de datacenter Azure, consulté le 13/03/2023  
+- https://www.ovhcloud.com/fr/datacenters-ovhcloud/, nbr datacenters vps ovhcloud, consulté le 13/03/2023  
+- https://ka-generate-pdf.herokuapp.com/?slug=nest-fondation-collective&lang=fr&rating=ratings, engagements développement durable Heroku, consulté le 13/03/2023  
+- https://github.com/supertanuki/numeriqueEcoResponsable, engagement développement durable github, consulté le 13/03/2023  
+- https://corporate.ovhcloud.com/fr/sustainability/environment/, engagement OVH sur le dévelopement durable, consulté le 13/03/2023  
+- https://azure.microsoft.com/fr-fr/explore/security/, sécurité microsoft Azure, consulté le 13/03/2023
