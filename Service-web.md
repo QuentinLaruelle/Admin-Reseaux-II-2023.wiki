@@ -31,8 +31,55 @@
 ### Comparaison
 
 
-| Critères | Maria DB              | MySQL                 | Oracle                                                          | Microsoft SQL | MongoDB |
-|----------|-----------------------|-----------------------|-----------------------------------------------------------------|---------------|---------|
-| Prix     | Open source (gratuit) | Open source (gratuit) | Gratuit pour version standard puis payer pour plus de fonctions | édition Express gratuite ensuite payant pour plus de fonctionnalités| Open source (gratuit) |
-| Documentation | La documentation est organisée, Abondante, facile à comprendre |
+| Critères | Maria DB              | MySQL                 | Oracle   | MongoDB |
+|----------|-----------------------|-----------------------|----------|---------|
+| Prix     | Open source (gratuit) | Open source (gratuit) | Gratuit pour version standard puis payer pour plus de fonctions | Open source (gratuit) |
+| Documentation | La documentation est organisée, Abondante, facile à comprendre | Documentation riche et détailler, régulièrement mise à jour |La documentation d'Oracle est régulièrement mise à jour, la documentation est organisée, informations détaillées sur l'installation, la configuration et l'utilisation | La documentation est organisée, Abondante, facile à comprendre, bien structurée |
+|Plateforme de déploiement | Sur site (machine physique), Cloud public (amazon web service), Conteneurs (docker) | Sur site (machine physique), Cloud public (amazon web service), Conteneurs (docker) | Sur site (machine physique), Cloud public (amazon web service), Conteneurs (docker) | Sur site (machine physique), Cloud public (amazon web service), Conteneurs (docker) |
+| Langages de programmation pris en charge | SQL, PHP, Python, JS | SQL, PHP, Python, C, .NET, (utilise Node.js pour interagir avec le js) |SQL, PHP, Python, JavaScript |JavaScript, Python, PHP, (n'utilise pas SQL) |
+|développement durable | ✔ | ✔ | ✔ | ✔ |
+|Lien entre les services Web | ✔ | ✔ | ✔ | ✔ |
+
+## Serveur Web utilisé
+
+- Nous utilisons Heroku car il est gratuit, facile d'apprentissage prend en charge les langages imposée par le client.   
+
+## Choix effectué
+
+### Présentation du choix et justification de la solution utilisé
+
+Nous avons décidez d'utiliser Maria DB et Docker.
+
+- Une documentation riche et mise à jour régulièrement.
+- Docker le client (dans le cadre du projet) nos oblige à utilisé cette technologie.
+- Maria DB compatible avec toutes nos technologies, open Source (gratuit), développement durable, suffisant pour notre projet.
+- Le client n'as pas besoin d'un site pousser donc les technologies peuvent être très basiques tout comme le code demander.
+
+## Bibliographie
+
+- Source pour Heroku : https://www.heroku.com/free
+- Différences entre MariaDB et MySQL : https://mariadb.com/kb/en/mariadb-vs-mysql-compatibility/
+- Différences entre MariaDB et Apache : https://mariadb.com/kb/en/comparison-of-mariadb-and-apache-web-server/
+- Exemples de SGBDR : https://www.softwaretestinghelp.com/types-of-database-management-systems/
+- Prix de MariaDB : https://mariadb.com/products/mariadb-platform/
+- Prix de MySQL : https://www.mysql.com/products/editions/
+- Prix d'Oracle : https://www.oracle.com/ca-fr/cloud/price-list.html
+- Prix de Microsoft SQL Server : https://www.microsoft.com/en-us/sql-server/sql-server-2019-pricing
+- Prix de MongoDB : https://www.mongodb.com/cloud/pricing
+- Documentation pour MariaDB : https://mariadb.com/kb/en/documentation/
+- Documentation pour MySQL : https://dev.mysql.com/doc/
+- Documentation pour Oracle : https://docs.oracle.com/en/database/
+- Documentation pour Microsoft SQL Server : https://docs.microsoft.com/en-us/sql/sql-server/?view=sql-server-ver15
+- Documentation pour MongoDB : https://docs.mongodb.com/
+- Plateformes de déploiement pour MariaDB : https://mariadb.com/products/skysql/docs/skycluster/
+- Plateformes de déploiement pour MySQL : https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/
+- Plateformes de déploiement pour Oracle : https://www.oracle.com/database/
+- Plateformes de déploiement pour Microsoft SQL Server : https://www.microsoft.com/en-us/sql-server/sql-server-downloads
+- Plateformes de déploiement pour MongoDB : https://www.mongodb.com/cloud/atlas
+- Langages de programmation pris en charge par MariaDB : https://mariadb.com/kb/en/mariadb-supported-languages/
+- Langages de programmation pris en charge par MySQL : https://dev.mysql.com/doc/connector-python/en/
+- Langages de programmation pris en charge par Oracle : https://docs.oracle.com/en/database/oracle/oracle-database/19/lnoci/oracle-call-interface-programmer-s-guide.html
+- Langages de programmation pris en charge par MongoDB : https://docs.mongodb.com/drivers/
+
+
 
