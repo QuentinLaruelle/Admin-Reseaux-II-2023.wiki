@@ -10,4 +10,4 @@ Bienvenue dans le wiki de notre projet d'admin réseaux II pour l'année 2023. L
 
 ### Schéma de l'infrastructure de conteneurisation 
 
-https://cdn.discordapp.com/attachments/1080104557008388157/1085520457941405756/schemaAdminII.png
+![image](https://user-images.githubusercontent.com/64018946/225772643-c1f2f705-473f-424c-a43d-e9252c043a09.png)
