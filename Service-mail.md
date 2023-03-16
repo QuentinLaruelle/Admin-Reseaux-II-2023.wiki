@@ -53,24 +53,35 @@ Voici quelque critère basés sur les demandes de l'entreprise :
 
 Service| Base de Données | Mise à jour | Linux/Unix | Windows | SSL/TLS
 -- | -- | -- | -- | -- | --
-Postfix | Oui | 21/01/2023 | Oui | Non | Oui
-Exim | Non | 08/10/2021 | Oui | Non | Oui
-Zimbra | Non | 21/09/2022 | Oui | Oui | Oui
-Mailu | N/A | 29/12/2021 | Oui | Non | Oui
+[Postfix](https://fr.wikipedia.org/wiki/Postfix) | Oui | 21/01/2023 | Oui | Non | Oui
+[Exim](https://fr.wikipedia.org/wiki/Exim) | Non | 08/10/2021 | Oui | Non | Oui
+[Zimbra](https://fr.wikipedia.org/wiki/Zimbra) | Non | 21/09/2022 | Oui | Oui | Oui
+[Mailu](https://github.com/Mailu/Mailu/blob/master/README.md) | N/A | 29/12/2021 | Oui | Non | Oui
 
 Il existe bien évidemment beaucoup plus de service utilisant SMTP mais seul ses 4 services ont été retenu en fonction des demandes du cliens.
 
--Postfix[³](https://fr.wikipedia.org/wiki/Postfix) a un système de sécurité avancées pour prévenir les spams et les virus, ainsi que de nombreuses options de configuration en fonction des besoins de l'utilisateur
+-Postfix a un système de sécurité avancées pour prévenir les spams et les virus, ainsi que de nombreuses options de configuration en fonction des besoins de l'utilisateur
 
--Exim[²](https://fr.wikipedia.org/wiki/Exim) peut être difficile à prendre en main pour les nouveaux utilisateurs et il ne se comporte pas particulièrement avec uen file d'attente longue
+-Exim peut être difficile à prendre en main pour les nouveaux utilisateurs et il ne se comporte pas particulièrement avec uen file d'attente longue
 
--Zimbra[¹](https://fr.wikipedia.org/wiki/Zimbra) est un suite collaborative de projet open source incluant Postfix
+-Zimbra est un suite collaborative de projet open source incluant Postfix
 
--Mailu[³](https://github.com/Mailu/Mailu/blob/master/README.md) est un logiciel gratuit qui peut être comparé à Postfix, de plus il est facile d'utilisation avec docker 
+-Mailu est un logiciel gratuit qui peut être comparé à Postfix, de plus il est facile d'utilisation avec docker 
 
 ### Service utilisant POP et IMAP
 
+Service| IMAP | POP | Linux/Unix | Windows | SSL/TLS
+-- | -- | -- | -- | -- | --
+[Doveco](https://fr.wikipedia.org/wiki/Dovecot#cite_note-3) | Oui | Oui | Oui | Non | Oui
+[Fetchmail](https://fr.wikipedia.org/wiki/Fetchmail) | Oui | Oui | Oui | Non | Oui
+[Mutt](https://fr.wikipedia.org/wiki/Mutt) | Oui | Oui | Oui | Non | Oui
+[Cyrus IMAP](https://www.cyrusimap.org/) | N/A | 29/12/2021 | Oui | Non | Oui
 
+-Dovecot, ["Dovecot était le leader mondial des serveurs IMAP avec près de trois millions de machines, soit 57,16 % du marché"](https://fr.wikipedia.org/wiki/Dovecot#cite_note-3) et il prend en charge l'IPv6
+
+-Fetchmail[⁷](https://www.fetchmail.info/fetchmail-features.html) est capable de supporter l'IPv6, POP et IMAP supportent [STARTTLS](https://www.ionos.fr/digitalguide/email/aspects-techniques/starttls)
+
+-Mutt 
 
 
  
