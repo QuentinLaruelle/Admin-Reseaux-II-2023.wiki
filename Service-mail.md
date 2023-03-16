@@ -64,9 +64,9 @@ Il existe bien évidemment beaucoup plus de service utilisant SMTP mais seul ses
 
 -Exim peut être difficile à prendre en main pour les nouveaux utilisateurs et il ne se comporte pas particulièrement avec uen file d'attente longue
 
--Zimbra est un suite collaborative incluant une version précompilé de Postfix
+-Zimbra[¹](https://fr.wikipedia.org/wiki/Zimbra) est un suite collaborative de projet open source incluant Postfix
 
--Mailu[cx](https://wiki.zimbra.com/wiki/Zimbra_MTA)
+-Mailu
 
 
  
