@@ -60,13 +60,17 @@ Mailu | N/A | 29/12/2021 | Oui | Non | Oui
 
 Il existe bien évidemment beaucoup plus de service utilisant SMTP mais seul ses 4 services ont été retenu en fonction des demandes du cliens.
 
--Postfix a un système de sécurité avancées pour prévenir les spams et les virus, ainsi que de nombreuses options de configuration en fonction des besoins de l'utilisateur
+-Postfix[³](https://fr.wikipedia.org/wiki/Postfix) a un système de sécurité avancées pour prévenir les spams et les virus, ainsi que de nombreuses options de configuration en fonction des besoins de l'utilisateur
 
--Exim peut être difficile à prendre en main pour les nouveaux utilisateurs et il ne se comporte pas particulièrement avec uen file d'attente longue
+-Exim[²](https://fr.wikipedia.org/wiki/Exim) peut être difficile à prendre en main pour les nouveaux utilisateurs et il ne se comporte pas particulièrement avec uen file d'attente longue
 
 -Zimbra[¹](https://fr.wikipedia.org/wiki/Zimbra) est un suite collaborative de projet open source incluant Postfix
 
--Mailu
+-Mailu[³](https://github.com/Mailu/Mailu/blob/master/README.md) est un logiciel gratuit qui peut être comparé à Postfix, de plus il est facile d'utilisation avec docker 
+
+### Service utilisant POP et IMAP
+
+
 
 
  
