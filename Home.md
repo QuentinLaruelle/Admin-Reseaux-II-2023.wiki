@@ -8,3 +8,6 @@ Bienvenue dans le wiki de notre projet d'admin réseaux II pour l'année 2023. L
  
 [L'analyse du service mail](https://github.com/QuentinLaruelle/Admin-Reseaux-II-2023/wiki/Service-mail#analyse-service-mail) est prise en charge par Martin Charlier.  
 
+### Schéma de l'infrastructure de conteneurisation 
+
+https://cdn.discordapp.com/attachments/1080104557008388157/1085520457941405756/schemaAdminII.png
