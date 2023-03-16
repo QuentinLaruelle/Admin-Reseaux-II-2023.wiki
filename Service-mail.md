@@ -92,6 +92,19 @@ Les deux logiciels retenus du tableau ci-dessus sont Dovecot et Fetchmail car il
 
 **Pour Dovecot :**
 
+- Minimiser les coûts en ressource
+- Grand notoriété donc beaucoup d'information à son sujet
+- Utilisation de techniques d'optimisation pour améliorer le débit de messages
+- Utilisation d'un grand nombre de protocole de sécurité tels que [TLS](https://fr.wikipedia.org/wiki/Transport_Layer_Security), [SASL](https://fr.wikipedia.org/wiki/Simple_Authentication_and_Security_Layer), etc
+
+**Pour Fetchmail :**
+
+- Fetchmail permet de récupérer les e-mails de plusieurs comptes de messagerie électronique externes et de les consolider sur un seul serveur de messagerie local, ce qui simplifie la gestion des e-mails pour les utilisateurs.
+- Il a un faible impact sur les ressources système
+- Mise à jour très régulièrement sachant que la dernière remonte au 26/02/2023
+
+Ils offrent tout les deux beaucoup d'avantage mais la forte notoriété et la masse d'information que fournit Dovecot ne sont pas négligable car cela facile l'utilisation du logiciel 
+
 ### Pour le service utilisant SMTP
 
 Sur base du tableau Zimba et Exim sont deux piste à écarter car ces deux logiciels sont difficile à prendre en main pour des utilisateurs qui ne sont pas familiarisé avec des serveurs messagerie. De plus la version gratuit de Zimba est asser mince et que pour débloquer toutes les options il faudra débourser 5 euro par utilisateur et par mois. J'ai pu lire que beaucoup d'utilisateurs se plaignaient du temps de réponse lorsqu'ils accèdent à leurs messagerie[*](https://www.capterra.be/software/60349/zimbra-collaboration-suite). En ce qui concerne Exim, il a du mal a générer un grand volume de mail ce qui peut provoquer des interruptions ou des ralentissements du système. 
