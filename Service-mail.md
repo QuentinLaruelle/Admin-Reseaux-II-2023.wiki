@@ -58,7 +58,7 @@ Service| Base de Données | Mise à jour | Linux/Unix | Windows | SSL/TLS
 [Zimbra](https://fr.wikipedia.org/wiki/Zimbra) | Non | 21/09/2022 | Oui | Oui | Oui
 [Mailu](https://github.com/Mailu/Mailu/blob/master/README.md) | N/A | 29/12/2021 | Oui | Non | Oui
 
-Il existe bien évidemment beaucoup plus de service utilisant SMTP mais seul ses 4 services ont été retenu en fonction des demandes du cliens.
+Il existe bien évidemment beaucoup plus de services utilisant SMTP mais seuls ces 4 services ont été retenus en fonction des demandes du client.
 
 -Postfix a un système de sécurité avancées pour prévenir les spams et les virus, ainsi que de nombreuses options de configuration en fonction des besoins de l'utilisateur
 
@@ -81,14 +81,14 @@ Service| IMAP | POP | Linux/Unix | Windows | SSL/TLS
 
 -Fetchmail[⁷](https://www.fetchmail.info/fetchmail-features.html) est capable de supporter l'IPv6, POP et IMAP supportent [STARTTLS](https://www.ionos.fr/digitalguide/email/aspects-techniques/starttls)
 
--Mutt propose des mise à jour asser régulière poster sur [ce-lien](http://www.mutt.org/) de plus il offre des possibilités de configuration très étendues  
+-Mutt propose des mise à jour assez régulière poster sur [ce-lien](http://www.mutt.org/) de plus il offre des possibilités de configuration très étendues  
 
 -Cyrus IMAP ["utilisé essentiellement pour gérer de très grandes quantités de comptes de courrier électronique."](https://fr.wikipedia.org/wiki/Cyrus_(logiciel))
 
 ## Choix du logiciel répondant au besoin client 
 
 ### Pour le service utilisant IMAP et POP
-Les deux logiciels retenus du tableau ci-dessus sont Dovecot et Fetchmail car ils répondent tout les deux aux critères de l'entreprise
+Les deux logiciels retenus du tableau ci-dessus sont Dovecot et Fetchmail car ils répondent tous les deux aux critères de l'entreprise
 
 **Pour Dovecot :**
 
@@ -103,21 +103,21 @@ Les deux logiciels retenus du tableau ci-dessus sont Dovecot et Fetchmail car il
 - Il a un faible impact sur les ressources système
 - Mise à jour très régulièrement sachant que la dernière remonte au 26/02/2023
 
-Ils offrent tout les deux beaucoup d'avantage mais la forte notoriété et la masse d'information que fournit Dovecot ne sont pas négligable car cela facile l'utilisation du logiciel 
+Ils offrent tous les deux beaucoup d'avantage mais la forte notoriété et la masse d'information que fournit Dovecot ne sont pas négligeable car cela facile l'utilisation du logiciel 
 
 ### Pour le service utilisant SMTP
 
-Sur base du tableau Zimba et Exim sont deux piste à écarter car ces deux logiciels sont difficile à prendre en main pour des utilisateurs qui ne sont pas familiarisé avec des serveurs messagerie. De plus la version gratuit de Zimba est asser mince et que pour débloquer toutes les options il faudra débourser 5 euro par utilisateur et par mois. J'ai pu lire que beaucoup d'utilisateurs se plaignaient du temps de réponse lorsqu'ils accèdent à leurs messagerie[*](https://www.capterra.be/software/60349/zimbra-collaboration-suite). En ce qui concerne Exim, il a du mal a générer un grand volume de mail ce qui peut provoquer des interruptions ou des ralentissements du système. 
+Sur base du tableau Zimba et Exim sont deux pistes à écarter car ces deux logiciels sont difficiles à prendre en main pour des utilisateurs qui ne sont pas familiarisé avec des serveurs messagerie. De plus, la version gratuite de Zimba est assez mince et que pour débloquer toutes les options il faudra débourser 5 euros par utilisateur et par mois. J'ai pu lire que beaucoup d'utilisateurs se plaignaient du temps de réponse lorsqu'ils accèdent à leurs messagerie[*](https://www.capterra.be/software/60349/zimbra-collaboration-suite). En ce qui concerne Exim, il a du mal à générer un grand volume de mail ce qui peut provoquer des interruptions ou des ralentissements du système. 
 
 **Il ne nous reste donc plus que 2 logiciels Postfix et Mailu**
 
 **D'un coter nous avons Postfix qui est un logiciel très complet et qui offre bon nombre d'avantages tel que :**
 
 - Mise à jour régulière (plusieurs pendant l'année voir lien [ci-joint](http://cdn.postfix.johnriley.me/mirrors/postfix-release/index.html))
-- Utilisation de plusieurs protocole de sécurité tel que [TLS](https://fr.wikipedia.org/wiki/Transport_Layer_Security), [SPF](https://fr.wikipedia.org/wiki/Sender_Policy_Framework), [DKIM](https://fr.wikipedia.org/wiki/DomainKeys_Identified_Mail), etc. Il possède aussi un filtrage de messages indésirables
+- Utilisation de plusieurs protocoles de sécurité tels que [TLS](https://fr.wikipedia.org/wiki/Transport_Layer_Security), [SPF](https://fr.wikipedia.org/wiki/Sender_Policy_Framework), [DKIM](https://fr.wikipedia.org/wiki/DomainKeys_Identified_Mail), etc. Il possède aussi un filtrage de messages indésirables
 - Il possède un très bonne gestion de ses ressources
 - Une très grande variété d'information car le logiciel est open source
-- D'un point de vu écoresponsable, Postfix est conçu pour minimiser la consommation de resources système et améliorer les perfomances celles-ci peuvent être retrouver dans les informations de mise à jour. 
+- D'un point de vue éco responsable, Postfix est conçu pour minimiser la consommation de ressources système et améliorer les performances celles-ci peuvent être retrouvées dans les informations de mise à jour. 
 
 **Mais il a aussi des inconvénients tel que :** 
 
@@ -128,13 +128,13 @@ Sur base du tableau Zimba et Exim sont deux piste à écarter car ces deux logic
 - Il offre des fonctionnalités de sécurité TLS/SSL et des outils anti-spam
 - Un possibilité de gérer les utilisateurs et les permissions pour contrôler l'accès
 - Mailu prend en charge les environnements Docker Compose
-- Plusieurs millions de téléchargements sur dockerhub ce qui veut dire qu'il y a beaucoup d'infomation à son sujet
+- Plusieurs millions de téléchargements sur dockerhub ce qui veut dire qu'il y a beaucoup d'information à son sujet
 
 **Ses inconvénients sont :** 
 
 - Mailu peut être complexe à configurer et à gérer 
 
-Les deux logiciels proposent énormément de fonctionnalité et possèdent une grand notoriété dans le milieu des services de messagerie. Mailu possède un gros avantage qui est sa familiarisation dans l'environement docker et de son coter Postfix a une meilleur gestion des ressources ce qui est un plus en ce qui concerne les demandes de l'entreprise au sujet du développement durable.
+Les deux logiciels proposent énormément de fonctionnalités et possèdent une grande notoriété dans le milieu des services de messagerie. Mailu possède un gros avantage qui est sa familiarisation dans l'environnement docker et de son côté Postfix a une meilleure gestion des ressources ce qui est un plus en ce qui concerne les demandes de l'entreprise au sujet du développement durable.
 
 
 
