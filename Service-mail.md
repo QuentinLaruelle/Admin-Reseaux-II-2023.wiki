@@ -75,13 +75,22 @@ Service| IMAP | POP | Linux/Unix | Windows | SSL/TLS
 [Doveco](https://fr.wikipedia.org/wiki/Dovecot#cite_note-3) | Oui | Oui | Oui | Non | Oui
 [Fetchmail](https://fr.wikipedia.org/wiki/Fetchmail) | Oui | Oui | Oui | Non | Oui
 [Mutt](https://fr.wikipedia.org/wiki/Mutt) | Oui | Oui | Oui | Non | Oui
-[Cyrus IMAP](https://www.cyrusimap.org/) | N/A | 29/12/2021 | Oui | Non | Oui
+[Cyrus IMAP](https://www.cyrusimap.org/) | Oui | Oui | Oui | Non | Oui
 
 -Dovecot, ["Dovecot était le leader mondial des serveurs IMAP avec près de trois millions de machines, soit 57,16 % du marché"](https://fr.wikipedia.org/wiki/Dovecot#cite_note-3) et il prend en charge l'IPv6
 
 -Fetchmail[⁷](https://www.fetchmail.info/fetchmail-features.html) est capable de supporter l'IPv6, POP et IMAP supportent [STARTTLS](https://www.ionos.fr/digitalguide/email/aspects-techniques/starttls)
 
--Mutt 
+-Mutt propose des mise à jour asser régulière poster sur [ce-lien](http://www.mutt.org/) de plus il offre des possibilités de configuration très étendues  
+
+-Cyrus IMAP ["utilisé essentiellement pour gérer de très grandes quantités de comptes de courrier électronique."](https://fr.wikipedia.org/wiki/Cyrus_(logiciel))
+
+## Choix du logiciel répondant au besoin client 
+
+### Pour le service utilisant IMAP et POP
+
+Sur base du tableau Zimba et Exim sont deux piste à écarter car ces deux logiciels sont difficile à prendre en main pour des utilisateurs qui ne sont pas familiarisé avec des serveurs messagerie. De plus la version gratuit de Zimba est asser mince et que pour débloquer toutes les options il faudra débourser 5 euro par utilisateur et par mois. J'ai pu lire que beaucoup d'utilisateurs se plaignaient du temps de réponse lorsqu'ils accèdent à leurs messagerie[*](https://www.capterra.be/software/60349/zimbra-collaboration-suite). En ce qui concerne Exim 
+
 
 
  
