@@ -62,7 +62,7 @@ Il existe bien évidemment beaucoup plus de service utilisant SMTP mais seul ses
 
 -Postfix a un système de sécurité avancées pour prévenir les spams et les virus, ainsi que de nombreuses options de configuration en fonction des besoins de l'utilisateur
 
--Exim peut être difficile à prendre en main pour les nouveaux utilisateurs et il ne se comporte pas particulièrement avec uen file d'attente longue
+-Exim peut être difficile à prendre en main pour les nouveaux utilisateurs et il ne se comporte pas particulièrement bien avec une file d'attente longue
 
 -Zimbra est un suite collaborative de projet open source incluant Postfix
 
@@ -88,8 +88,58 @@ Service| IMAP | POP | Linux/Unix | Windows | SSL/TLS
 ## Choix du logiciel répondant au besoin client 
 
 ### Pour le service utilisant IMAP et POP
+Les deux logiciels retenus du tableau ci-dessus sont Dovecot et Fetchmail car ils répondent tout les deux aux critères de l'entreprise
 
-Sur base du tableau Zimba et Exim sont deux piste à écarter car ces deux logiciels sont difficile à prendre en main pour des utilisateurs qui ne sont pas familiarisé avec des serveurs messagerie. De plus la version gratuit de Zimba est asser mince et que pour débloquer toutes les options il faudra débourser 5 euro par utilisateur et par mois. J'ai pu lire que beaucoup d'utilisateurs se plaignaient du temps de réponse lorsqu'ils accèdent à leurs messagerie[*](https://www.capterra.be/software/60349/zimbra-collaboration-suite). En ce qui concerne Exim 
+**Pour Dovecot :**
+
+### Pour le service utilisant SMTP
+
+Sur base du tableau Zimba et Exim sont deux piste à écarter car ces deux logiciels sont difficile à prendre en main pour des utilisateurs qui ne sont pas familiarisé avec des serveurs messagerie. De plus la version gratuit de Zimba est asser mince et que pour débloquer toutes les options il faudra débourser 5 euro par utilisateur et par mois. J'ai pu lire que beaucoup d'utilisateurs se plaignaient du temps de réponse lorsqu'ils accèdent à leurs messagerie[*](https://www.capterra.be/software/60349/zimbra-collaboration-suite). En ce qui concerne Exim, il a du mal a générer un grand volume de mail ce qui peut provoquer des interruptions ou des ralentissements du système. 
+
+**Il ne nous reste donc plus que 2 logiciels Postfix et Mailu**
+
+**D'un coter nous avons Postfix qui est un logiciel très complet et qui offre bon nombre d'avantages tel que :**
+
+- Mise à jour régulière (plusieurs pendant l'année voir lien [ci-joint](http://cdn.postfix.johnriley.me/mirrors/postfix-release/index.html))
+- Utilisation de plusieurs protocole de sécurité tel que [TLS](https://fr.wikipedia.org/wiki/Transport_Layer_Security), [SPF](https://fr.wikipedia.org/wiki/Sender_Policy_Framework), [DKIM](https://fr.wikipedia.org/wiki/DomainKeys_Identified_Mail), etc. Il possède aussi un filtrage de messages indésirables
+- Il possède un très bonne gestion de ses ressources
+- Une très grande variété d'information car le logiciel est open source
+- D'un point de vu écoresponsable, Postfix est conçu pour minimiser la consommation de resources système et améliorer les perfomances celles-ci peuvent être retrouver dans les informations de mise à jour. 
+
+**Mais il a aussi des inconvénients tel que :** 
+
+- Il est très difficile à configurer pour des utilisateurs qui n'ont pas l'habitude d'utiliser ce genre d'outils
+
+**En ce qui concerne les avantages à Mailu :**
+
+- Il offre des fonctionnalités de sécurité TLS/SSL et des outils anti-spam
+- Un possibilité de gérer les utilisateurs et les permissions pour contrôler l'accès
+- Mailu prend en charge les environnements Docker Compose
+- Plusieurs millions de téléchargements sur dockerhub ce qui veut dire qu'il y a beaucoup d'infomation à son sujet
+
+**Ses inconvénients sont :** 
+
+- Mailu peut être complexe à configurer et à gérer 
+
+Les deux logiciels proposent énormément de fonctionnalité et possèdent une grand notoriété dans le milieu des services de messagerie. Mailu possède un gros avantage qui est sa familiarisation dans l'environement docker et de son coter Postfix a une meilleur gestion des ressources ce qui est un plus en ce qui concerne les demandes de l'entreprise au sujet du développement durable.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
