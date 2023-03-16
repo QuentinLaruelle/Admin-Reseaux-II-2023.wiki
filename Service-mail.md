@@ -31,14 +31,37 @@
 ## Choix des solutions logicielles
 ### Détermination des critères de choix en regard de la demande du client
 
-Critère | Mailu | Postfix | Zimbra | OpenSMTPD | iRedMail
--- | -- | -- | -- | -- | --
-Format d'adresse e-mail | Oui | Oui | Oui | Oui | Oui
-Adresses e-mail génériques | Oui | Oui | Oui | Oui | Oui
-Client de messagerie lourd | Oui | Oui | Oui | Oui | Oui
-Consulter e-mails à distance | Oui | Oui | Oui | Oui | Oui
-Envoyer e-mails à distance | Oui | Oui | Oui | Oui | Oui
-Stockage | Stockage intégré | Stockage externe | Stockage intégré | Stockage intégré | Stockage intégré
+En vu des demandes du clients pour que les services soient sur des serveurs différents, nous avons décidé de séparer les services utilisant SMTP (gestion) et les service utilisant IMAP/POP (consultation) en deux conteneurs différent.
+
+Voici quelque critère basés sur les demandes de l'entreprise : 
+
+- L'utilisation de TLS par le service est à privilégier pour une meilleur sécurité
+- L'open source peut être intéressant à envisager pour la gratuité du service et sa flexibilité (innovation)
+- La fiabilité du service vérifier qu'il fasse des mise à jour fréquemment pour patcher des éventuelles failles de sécurité
+- Un logiciel à consommation réduite sera une piste à favoriser car le développement durable est valeur forte pour l'entreprise
+- La vitesse de traitement des données pour améliorer l'efficacité de l'entreprise
+- la notoriété du service peut être aussi prise en compte pour une plus grande variété d'information comparé à un service moins connu 
+
+### En ce qui concerne le service utilisant POP et IMAP
+
+- D'un point de vu compatibilité, s'assurer que le service de messagerie prend en charge POP et IMAP pour avoir différentes manière de réception en fonction des demandes des employés
+
+- La prise en charge de l'ipv6 peut être aussi aborder dans le cas où l'entreprise souhaite utiliser ce dernier
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
 
 
 
