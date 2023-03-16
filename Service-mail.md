@@ -48,42 +48,28 @@ Voici quelque critère basés sur les demandes de l'entreprise :
 
 - La prise en charge de l'ipv6 peut être aussi aborder dans le cas où l'entreprise souhaite utiliser ce dernier
 
+## Identifications des solutions possible et tableau comparatif
+### Service utilisant SMTP
 
+Service| Base de Données | Mise à jour | Linux/Unix | Windows | SSL/TLS
+-- | -- | -- | -- | -- | --
+Postfix | Oui | 21/01/2023 | Oui | Non | Oui
+Exim | Non | 08/10/2021 | Oui | Non | Oui
+Zimbra | Non | 21/09/2022 | Oui | Oui | Oui
+Mailu | N/A | 29/12/2021 | Oui | Non | Oui
 
+Il existe bien évidemment beaucoup plus de service utilisant SMTP mais seul ses 4 services ont été retenu en fonction des demandes du cliens.
 
+-Postfix a un système de sécurité avancées pour prévenir les spams et les virus, ainsi que de nombreuses options de configuration en fonction des besoins de l'utilisateur
 
+-Exim peut être difficile à prendre en main pour les nouveaux utilisateurs et il ne se comporte pas particulièrement avec uen file d'attente longue
 
+-Zimbra est un suite collaborative incluant une version précompilé de Postfix
 
-
-
-
-
-
+-Mailu[cx](https://wiki.zimbra.com/wiki/Zimbra_MTA)
 
 
  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
