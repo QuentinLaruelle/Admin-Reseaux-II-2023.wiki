@@ -79,9 +79,9 @@ Service| IMAP | POP | Linux/Unix | Windows | SSL/TLS
 
 -Dovecot⁶, ["Dovecot était le leader mondial des serveurs IMAP avec près de trois millions de machines, soit 57,16 % du marché"](https://fr.wikipedia.org/wiki/Dovecot#cite_note-3) et il prend en charge l'IPv6
 
--Fetchmail⁷ est capable de supporter l'IPv6, POP et IMAP supportent [STARTTLS](https://www.ionos.fr/digitalguide/email/aspects-techniques/starttls)
+-Fetchmail⁷ est capable de supporter l'IPv6, POP et IMAP supportent STARTTLS¹¹
 
--Mutt⁸ propose des mise à jour assez régulière poster sur [ce-lien](http://www.mutt.org/) de plus il offre des possibilités de configuration très étendues  
+-Mutt⁸ propose des mise à jour assez régulière poster sur [ce-lien¹²](http://www.mutt.org/) de plus il offre des possibilités de configuration très étendues  
 
 -Cyrus IMAP⁹ ["utilisé essentiellement pour gérer de très grandes quantités de comptes de courrier électronique."](https://fr.wikipedia.org/wiki/Cyrus_(logiciel))
 
@@ -109,12 +109,12 @@ Ils offrent tous les deux beaucoup d'avantage mais la forte notoriété et la ma
 
 Sur base du tableau Zimba et Exim sont deux pistes à écarter car ces deux logiciels sont difficiles à prendre en main pour des utilisateurs qui ne sont pas familiarisé avec des serveurs messagerie. De plus, la version gratuite de Zimba est assez mince et que pour débloquer toutes les options il faudra débourser 5 euros par utilisateur et par mois. J'ai pu lire que beaucoup d'utilisateurs se plaignaient du temps de réponse lorsqu'ils accèdent à leurs messagerie[*](https://www.capterra.be/software/60349/zimbra-collaboration-suite). En ce qui concerne Exim, il a du mal à générer un grand volume de mail ce qui peut provoquer des interruptions ou des ralentissements du système. 
 
-**Il ne nous reste donc plus que 2 logiciels Postfix et Mailu**
+**Il ne nous reste donc plus que 2 logiciels Postfix et Mailu¹⁰**
 
 **D'un coter nous avons Postfix qui est un logiciel très complet et qui offre bon nombre d'avantages tel que :**
 
-- Mise à jour régulière (plusieurs pendant l'année voir lien [ci-joint](http://cdn.postfix.johnriley.me/mirrors/postfix-release/index.html))
-- Utilisation de plusieurs protocoles de sécurité tels que [TLS](https://fr.wikipedia.org/wiki/Transport_Layer_Security), [SPF](https://fr.wikipedia.org/wiki/Sender_Policy_Framework), [DKIM](https://fr.wikipedia.org/wiki/DomainKeys_Identified_Mail), etc. Il possède aussi un filtrage de messages indésirables
+- Mise à jour régulière (plusieurs pendant l'année voir lien [ci-joint¹³](http://cdn.postfix.johnriley.me/mirrors/postfix-release/index.html))
+- Utilisation de plusieurs protocoles de sécurité tels que [TLS¹⁴](https://fr.wikipedia.org/wiki/Transport_Layer_Security), [SPF](https://fr.wikipedia.org/wiki/Sender_Policy_Framework), [DKIM¹⁵](https://fr.wikipedia.org/wiki/DomainKeys_Identified_Mail), etc. Il possède aussi un filtrage de messages indésirables
 - Il possède un très bonne gestion de ses ressources
 - Une très grande variété d'information car le logiciel est open source
 - D'un point de vue éco responsable, Postfix est conçu pour minimiser la consommation de ressources système et améliorer les performances celles-ci peuvent être retrouvées dans les informations de mise à jour. 
@@ -141,7 +141,7 @@ Les deux logiciels proposent énormément de fonctionnalités et possèdent une 
 
 En ce qui concerne le logiciel utilisé pour la gestion et l'envoi et la gestion des mails (SMTP) dans le but de répondre aux besoins de l'entreprise WoodyToys sera Postfix pour son optimisation des ressource avec comme exemple la délégation d'un courriel à un programme externe ce qui fait de lui un outils à faible consommation donc moins impactant pour l'écologie. Il est aussi réputé pour ses nombreux avantages d'un point de vue sécurité ce qui est indispensable dans le cadre d'une utilisation pour une entreprise. Il possède aussi un grand nombre d'anti-spam ce qui est un plus pour la sécurité des employés qui pourraient recevoir des mails indésirables.
 
-Pour le logiciel de réception POP/IMAP se sera Dovecot pour ses nombreuses options de sécurité avec SSL/TLS et son utilisation de l'IPv6. Il possède aussi de nombreux outils de migration des serveurs IMAP, Uw-POP3, Linuxconf, VIMAP, etc. En 2020, Dovecot disposait d'au moins 2,9 millions de serveurs IMAP soit près de 77% du marché du serveur IMAP[*](https://openemailsurvey.org/).
+Pour le logiciel de réception POP/IMAP se sera Dovecot pour ses nombreuses options de sécurité avec SSL/TLS et son utilisation de l'IPv6. Il possède aussi de nombreux outils de migration des serveurs IMAP, Uw-POP3, Linuxconf, VIMAP, etc. En 2020, Dovecot disposait d'au moins 2,9 millions de serveurs IMAP soit près de 77% du marché du serveur IMAP[¹⁶](https://openemailsurvey.org/).
 
 ## Bibliographie
 
@@ -166,6 +166,23 @@ Pour le logiciel de réception POP/IMAP se sera Dovecot pour ses nombreuses opti
 8.Wikipedia, https://fr.wikipedia.org/wiki/Mutt, 6 mai 2021, consulté le 08/03/2023
 
 9.Wikipedia, https://fr.wikipedia.org/wiki/Cyrus_(logiciel), 29 août 2019, consulté le 08/03/2023
+
+10.bors[bot] et Diman0, https://github.com/mailu/mailu, mars 2023, consulté le 08/03/2023
+
+11.https://www.ionos.fr/digitalguide/email/aspects-techniques/starttls, 03 mars 2022, consulté le 08/03/2023
+
+12.kevin8t8, http://www.mutt.org/, 12 novembre 2022, consulté le 08/03/2023
+
+13.http://cdn.postfix.johnriley.me/mirrors/postfix-release/index.html, consulté le 08/03/2023
+
+14.Wikipedia, https://fr.wikipedia.org/wiki/Transport_Layer_Security, 16 mars 2023, consulté le 09/03/2023
+
+15.Wikipedia, https://fr.wikipedia.org/wiki/DomainKeys_Identified_Mail, 26 juillet 2022, consulté le 09/03/2023
+
+16.https://openemailsurvey.org/, 2020, consulté le 09/03/2023
+
+
+
 
 
 
