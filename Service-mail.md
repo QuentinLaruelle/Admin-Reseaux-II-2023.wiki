@@ -146,15 +146,25 @@ Pour le logiciel de réception POP/IMAP se sera Dovecot pour ses nombreuses opti
 ## Bibliographie
 
 1.Wikipedia, https://en.wikipedia.org/wiki/Comparison_of_mail_servers, 22 avril 2022, consulté le 03/03/2023
+
 2.Wikipedia, https://fr.wikipedia.org/wiki/Postfix, 22 avril 2022, consulté le 3/03/2023
+
 2.Développeurs Postfix, https://www.postfix.org/announcements.html, 21 janvier 2023, consulté le 03/03/2023
+
 3.Wikipedia, https://fr.wikipedia.org/wiki/Exim, 9 avril 2022, consulté le 03/03/2023
+
 3.Développeurs Exim, https://www.exim.org/docs.html, 28 septembre 2021, consulté le 05/03/2023
+
 4.https://mailu.io/1.9/,2018, consulté le 05/03/2023
+
 5.Wikipedia, https://fr.wikipedia.org/wiki/Liste_de_serveurs_de_mail#POP/IMAP, 17 mai 2020, consulté le 05/03/2023
+
 6.Wikipedia, https://fr.wikipedia.org/wiki/Dovecot, 26 janvier 2021, consulté le 05/03/2023
+
 7.Développeurs Fetchmail, https://www.fetchmail.info/index.html, 26 février 2023, consulté le 05/03/2023
+
 8.Wikipedia, https://fr.wikipedia.org/wiki/Mutt, 6 mai 2021, consulté le 08/03/2023
+
 9.Wikipedia, https://fr.wikipedia.org/wiki/Cyrus_(logiciel), 29 août 2019, consulté le 08/03/2023
 
 
