@@ -177,7 +177,7 @@ Pour le logiciel de réception POP/IMAP se sera **Dovecot** pour ses nombreuses 
 16.https://openemailsurvey.org/, 2020, consulté le 09/03/2023
 
 ***
-Projet Admin II </br>
+Projet Admin II <br>
 Charlier Martin
 
 
