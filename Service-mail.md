@@ -134,9 +134,9 @@ Les deux logiciels proposent énormément de fonctionnalités et possèdent une 
 
 ## Conclusion
 
-En ce qui concerne le logiciel utilisé pour la gestion et l'envoi et la gestion des mails (SMTP) dans le but de répondre aux besoins de l'entreprise WoodyToys sera Postfix pour son optimisation des ressource avec comme exemple la délégation d'un courriel à un programme externe ce qui fait de lui un outils à faible consommation donc moins impactant pour l'écologie. Il est aussi réputé pour ses nombreux avantages d'un point de vue sécurité ce qui est indispensable dans le cadre d'une utilisation pour une entreprise. Il possède aussi un grand nombre d'anti-spam ce qui est un plus pour la sécurité des employés qui pourraient recevoir des mails indésirables.
+En ce qui concerne le logiciel utilisé pour la gestion et l'envoi et la gestion des mails (SMTP) dans le but de répondre aux besoins de l'entreprise WoodyToys sera **Postfix** pour son optimisation des ressource avec comme exemple la délégation d'un courriel à un programme externe ce qui fait de lui un outils à faible consommation donc moins impactant pour l'écologie. Il est aussi réputé pour ses nombreux avantages d'un point de vue sécurité ce qui est indispensable dans le cadre d'une utilisation pour une entreprise. Il possède aussi un grand nombre d'anti-spam ce qui est un plus pour la sécurité des employés qui pourraient recevoir des mails indésirables.
 
-Pour le logiciel de réception POP/IMAP se sera Dovecot pour ses nombreuses options de sécurité avec SSL/TLS et son utilisation de l'IPv6. Il possède aussi de nombreux outils de migration des serveurs IMAP, Uw-POP3, Linuxconf, VIMAP, etc. En 2020, Dovecot disposait d'au moins 2,9 millions de serveurs IMAP soit près de 77% du marché du serveur IMAP[¹⁶](https://openemailsurvey.org/).
+Pour le logiciel de réception POP/IMAP se sera **Dovecot** pour ses nombreuses options de sécurité avec SSL/TLS et son utilisation de l'IPv6. Il possède aussi de nombreux outils de migration des serveurs IMAP, Uw-POP3, Linuxconf, VIMAP, etc. En 2020, Dovecot disposait d'au moins 2,9 millions de serveurs IMAP soit près de 77% du marché du serveur IMAP[¹⁶](https://openemailsurvey.org/).
 
 ## Bibliographie
 
