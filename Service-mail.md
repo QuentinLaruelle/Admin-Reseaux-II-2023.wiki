@@ -49,7 +49,7 @@ Voici quelque critère basés sur les demandes de l'entreprise :
 - La prise en charge de l'ipv6 peut être aussi aborder dans le cas où l'entreprise souhaite utiliser ce dernier
 
 ## Identifications des solutions possible et tableau comparatif
-### Service utilisant SMTP
+### Service utilisant SMTP¹
 
 Service| Base de Données | Mise à jour | Linux/Unix | Windows | SSL/TLS
 -- | -- | -- | -- | -- | --
@@ -60,13 +60,12 @@ Service| Base de Données | Mise à jour | Linux/Unix | Windows | SSL/TLS
 
 Il existe bien évidemment beaucoup plus de services utilisant SMTP mais seuls ces 4 services ont été retenus en fonction des demandes du client.
 
--Postfix a un système de sécurité avancées pour prévenir les spams et les virus, ainsi que de nombreuses options de configuration en fonction des besoins de l'utilisateur
+-Postfix² a un système de sécurité avancées pour prévenir les spams et les virus, ainsi que de nombreuses options de configuration en fonction des besoins de l'utilisateur
 
--Exim peut être difficile à prendre en main pour les nouveaux utilisateurs et il ne se comporte pas particulièrement bien avec une file d'attente longue
+-Exim³ peut être difficile à prendre en main pour les nouveaux utilisateurs et il ne se comporte pas particulièrement bien avec une file d'attente long
+-Zimbra⁴ est un suite collaborative de projet open source incluant Postfix
 
--Zimbra est un suite collaborative de projet open source incluant Postfix
-
--Mailu est un logiciel gratuit qui peut être comparé à Postfix, de plus il est connu pour être utilisé dans l'environnement docker
+-Mailu⁴ est un logiciel gratuit qui peut être comparé à Postfix, de plus il est connu pour être utilisé dans l'environnement docker
 
 ### Service utilisant POP et IMAP
 
@@ -142,6 +141,17 @@ Les deux logiciels proposent énormément de fonctionnalités et possèdent une 
 En ce qui concerne le logiciel utilisé pour la gestion et l'envoi et la gestion des mails (SMTP) dans le but de répondre aux besoins de l'entreprise WoodyToys sera Postfix pour son optimisation des ressource avec comme exemple la délégation d'un courriel à un programme externe ce qui fait de lui un outils à faible consommation donc moins impactant pour l'écologie. Il est aussi réputé pour ses nombreux avantages d'un point de vue sécurité ce qui est indispensable dans le cadre d'une utilisation pour une entreprise. Il possède aussi un grand nombre d'anti-spam ce qui est un plus pour la sécurité des employés qui pourraient recevoir des mails indésirables.
 
 Pour le logiciel de réception POP/IMAP se sera Dovecot pour ses nombreuses options de sécurité avec SSL/TLS et son utilisation de l'IPv6. Il possède aussi de nombreux outils de migration des serveurs IMAP, Uw-POP3, Linuxconf, VIMAP, etc. En 2020, Dovecot disposait d'au moins 2,9 millions de serveurs IMAP soit près de 77% du marché du serveur IMAP[*](https://openemailsurvey.org/).
+
+## Bibliographie
+
+1.Wikipedia,https://en.wikipedia.org/wiki/Comparison_of_mail_servers, 22 avril 2022, consulté le 13/03/2023
+2.Wikipedia,https://fr.wikipedia.org/wiki/Postfix, 22 avril 2022, consulté le 13/03/2023
+2.Développeurs Postfix,https://www.postfix.org/announcements.html, 21 janvier 2023, consulté le 13/03/2023
+3.Wikipedia,https://fr.wikipedia.org/wiki/Exim, 9 avril 2022, consulté le 15/03/2023
+3.Développeurs Exim,https://www.exim.org/docs.html, 28 septembre 2021, consulté le 15/03/2023
+4.https://mailu.io/1.9/,2018, consulté le 15/03/2023
+
+
 
  
 
