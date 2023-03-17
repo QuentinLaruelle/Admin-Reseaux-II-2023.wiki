@@ -23,11 +23,6 @@
 
 - Configurer la sécurité du serveur de messagerie pour empêcher l'accès non autorisé aux courriers électroniques de l'entreprise
 
-## Identification des choix architecturaux
-### Discussion des altérnatives possibles
-
-### Justification du choix posé
-### Traduction du choix d'architecture en schéma réseau
 ## Choix des solutions logicielles
 ### Détermination des critères de choix en regard de la demande du client
 
