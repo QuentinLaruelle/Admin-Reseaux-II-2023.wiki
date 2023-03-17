@@ -63,11 +63,12 @@ Il existe bien évidemment beaucoup plus de services utilisant SMTP mais seuls c
 -Postfix² a un système de sécurité avancées pour prévenir les spams et les virus, ainsi que de nombreuses options de configuration en fonction des besoins de l'utilisateur
 
 -Exim³ peut être difficile à prendre en main pour les nouveaux utilisateurs et il ne se comporte pas particulièrement bien avec une file d'attente long
+
 -Zimbra⁴ est un suite collaborative de projet open source incluant Postfix
 
 -Mailu⁴ est un logiciel gratuit qui peut être comparé à Postfix, de plus il est connu pour être utilisé dans l'environnement docker
 
-### Service utilisant POP et IMAP
+### Service utilisant POP et IMAP⁵
 
 Service| IMAP | POP | Linux/Unix | Windows | SSL/TLS
 -- | -- | -- | -- | -- | --
@@ -76,13 +77,13 @@ Service| IMAP | POP | Linux/Unix | Windows | SSL/TLS
 [Mutt](https://fr.wikipedia.org/wiki/Mutt) | Oui | Oui | Oui | Non | Oui
 [Cyrus IMAP](https://www.cyrusimap.org/) | Oui | Oui | Oui | Non | Oui
 
--Dovecot, ["Dovecot était le leader mondial des serveurs IMAP avec près de trois millions de machines, soit 57,16 % du marché"](https://fr.wikipedia.org/wiki/Dovecot#cite_note-3) et il prend en charge l'IPv6
+-Dovecot⁶, ["Dovecot était le leader mondial des serveurs IMAP avec près de trois millions de machines, soit 57,16 % du marché"](https://fr.wikipedia.org/wiki/Dovecot#cite_note-3) et il prend en charge l'IPv6
 
--Fetchmail[⁷](https://www.fetchmail.info/fetchmail-features.html) est capable de supporter l'IPv6, POP et IMAP supportent [STARTTLS](https://www.ionos.fr/digitalguide/email/aspects-techniques/starttls)
+-Fetchmail⁷ est capable de supporter l'IPv6, POP et IMAP supportent [STARTTLS](https://www.ionos.fr/digitalguide/email/aspects-techniques/starttls)
 
--Mutt propose des mise à jour assez régulière poster sur [ce-lien](http://www.mutt.org/) de plus il offre des possibilités de configuration très étendues  
+-Mutt⁸ propose des mise à jour assez régulière poster sur [ce-lien](http://www.mutt.org/) de plus il offre des possibilités de configuration très étendues  
 
--Cyrus IMAP ["utilisé essentiellement pour gérer de très grandes quantités de comptes de courrier électronique."](https://fr.wikipedia.org/wiki/Cyrus_(logiciel))
+-Cyrus IMAP⁹ ["utilisé essentiellement pour gérer de très grandes quantités de comptes de courrier électronique."](https://fr.wikipedia.org/wiki/Cyrus_(logiciel))
 
 ## Choix du logiciel répondant au besoin client 
 
@@ -144,12 +145,18 @@ Pour le logiciel de réception POP/IMAP se sera Dovecot pour ses nombreuses opti
 
 ## Bibliographie
 
-1.Wikipedia,https://en.wikipedia.org/wiki/Comparison_of_mail_servers, 22 avril 2022, consulté le 13/03/2023
-2.Wikipedia,https://fr.wikipedia.org/wiki/Postfix, 22 avril 2022, consulté le 13/03/2023
-2.Développeurs Postfix,https://www.postfix.org/announcements.html, 21 janvier 2023, consulté le 13/03/2023
-3.Wikipedia,https://fr.wikipedia.org/wiki/Exim, 9 avril 2022, consulté le 15/03/2023
-3.Développeurs Exim,https://www.exim.org/docs.html, 28 septembre 2021, consulté le 15/03/2023
-4.https://mailu.io/1.9/,2018, consulté le 15/03/2023
+1.Wikipedia, https://en.wikipedia.org/wiki/Comparison_of_mail_servers, 22 avril 2022, consulté le 03/03/2023
+2.Wikipedia, https://fr.wikipedia.org/wiki/Postfix, 22 avril 2022, consulté le 3/03/2023
+2.Développeurs Postfix, https://www.postfix.org/announcements.html, 21 janvier 2023, consulté le 03/03/2023
+3.Wikipedia, https://fr.wikipedia.org/wiki/Exim, 9 avril 2022, consulté le 03/03/2023
+3.Développeurs Exim, https://www.exim.org/docs.html, 28 septembre 2021, consulté le 05/03/2023
+4.https://mailu.io/1.9/,2018, consulté le 05/03/2023
+5.Wikipedia, https://fr.wikipedia.org/wiki/Liste_de_serveurs_de_mail#POP/IMAP, 17 mai 2020, consulté le 05/03/2023
+6.Wikipedia, https://fr.wikipedia.org/wiki/Dovecot, 26 janvier 2021, consulté le 05/03/2023
+7.Développeurs Fetchmail, https://www.fetchmail.info/index.html, 26 février 2023, consulté le 05/03/2023
+8.Wikipedia, https://fr.wikipedia.org/wiki/Mutt, 6 mai 2021, consulté le 08/03/2023
+9.Wikipedia, https://fr.wikipedia.org/wiki/Cyrus_(logiciel), 29 août 2019, consulté le 08/03/2023
+
 
 
 
