@@ -66,7 +66,7 @@ Il existe bien évidemment beaucoup plus de services utilisant SMTP mais seuls c
 
 -Zimbra est un suite collaborative de projet open source incluant Postfix
 
--Mailu est un logiciel gratuit qui peut être comparé à Postfix, de plus il est facile d'utilisation avec docker 
+-Mailu est un logiciel gratuit qui peut être comparé à Postfix, de plus il est connu pour être utilisé dans l'environnement docker
 
 ### Service utilisant POP et IMAP
 
@@ -103,7 +103,7 @@ Les deux logiciels retenus du tableau ci-dessus sont Dovecot et Fetchmail car il
 - Il a un faible impact sur les ressources système
 - Mise à jour très régulièrement sachant que la dernière remonte au 26/02/2023
 
-Ils offrent tous les deux beaucoup d'avantage mais la forte notoriété et la masse d'information que fournit Dovecot ne sont pas négligeable car cela facile l'utilisation du logiciel 
+Ils offrent tous les deux beaucoup d'avantage mais la forte notoriété et la masse d'information que fournit Dovecot ne sont pas négligeable car cela facile l'utilisation du logiciel. Fetchmail pouvait être un bon service pour ses options et le fait qu'il support l'IPv6 mais le gros problème c'est qu'il a de grosse faille de sécurité et qu'il passe assez fréquemment en "mode maintenance" ce qui bloque absolument tout.
 
 ### Pour le service utilisant SMTP
 
@@ -118,6 +118,7 @@ Sur base du tableau Zimba et Exim sont deux pistes à écarter car ces deux logi
 - Il possède un très bonne gestion de ses ressources
 - Une très grande variété d'information car le logiciel est open source
 - D'un point de vue éco responsable, Postfix est conçu pour minimiser la consommation de ressources système et améliorer les performances celles-ci peuvent être retrouvées dans les informations de mise à jour. 
+- Permet de déléguer le contrôle d'un courriel à un programme externe, ce qui va allèger le poids que doit gérer le MTA[*](https://fr.wikipedia.org/wiki/R%C3%A8gles_de_d%C3%A9l%C3%A9gation_de_Postfix)
 
 **Mais il a aussi des inconvénients tel que :** 
 
@@ -134,7 +135,18 @@ Sur base du tableau Zimba et Exim sont deux pistes à écarter car ces deux logi
 
 - Mailu peut être complexe à configurer et à gérer 
 
-Les deux logiciels proposent énormément de fonctionnalités et possèdent une grande notoriété dans le milieu des services de messagerie. Mailu possède un gros avantage qui est sa familiarisation dans l'environnement docker et de son côté Postfix a une meilleure gestion des ressources ce qui est un plus en ce qui concerne les demandes de l'entreprise au sujet du développement durable.
+Les deux logiciels proposent énormément de fonctionnalités et possèdent une grande notoriété dans le milieu des services de messagerie. Mailu possède un gros avantage qui est sa familiarisation dans l'environnement docker et de son côté Postfix a une meilleure gestion des ressources ce qui est un plus en ce qui concerne les demandes de l'entreprise au sujet du développement durable. Le fait qu'il puisse déléguer le contrôle d'un courriel à un programme externe lui permettant d'alléger le poids que doit gérer le MTA lui donne un sacré avantage sur l'optimisation des ressources.
+
+## Conclusion
+
+En ce qui concert le logiciel utilisé pour la gestion et l'envoi et la gestion des mails (SMTP) dans le but de répondre aux besoins de l'entreprise WoodyToys sera Postfix pour son optimisation des ressource avec comme exemple la délégation d'un courriel à un programme externe ce qui fait de lui un outils à faible consomation donc moins impactant pour l'écologie. Il est aussi réputé pour ses nombreux avantages d'un point de vu sécurité ce qui est indispensable dans le cadre d'une utilisation pour une entreprise. Il possède aussi un grand nombre d'anti-spam ce qui est un plus pour la sécurité des employés qui pourrait recevoir des mails indésirables.
+Pour le logiciel de réception POP/IMAP se sera Dovecot pour ses nombreuses options de sécurité avec SSL/TLS et son utilisation de l'IPv6. Il possède aussi de nombreux outils de migration des serveurs IMAP, Uw-POP3, Linuxconf, VIMAP, etc. Il
+
+ 
+
+
+
+
 
 
 
