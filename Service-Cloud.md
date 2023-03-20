@@ -8,7 +8,8 @@
 - WoodyToys a besoin d'un hébergeur qui supporte le déploiement de conteneur.
 ## Choix architectural  
 ### schéma réseau
-![schémaAdminII](https://user-images.githubusercontent.com/71380161/225292268-0b0d360a-bbe0-4be0-b2c8-dff4b8056053.png)
+![Screenshot (8)](https://user-images.githubusercontent.com/71380161/226399226-0086e5c2-9029-4638-9c35-037a0a0567fc.png)
+
 ### Justification  
 Nous avons choisi ce schéma réseau pour pouvoir répondre au mieux aux consignes du projet. Nous isolons l'espace de travail local et cloud d'Internet avec un pare-feu pour sécuriser au mieux l'environnement de travail des employés et l'entreprise WoodyToys. La base de données est isolée pour augmenter sa sécurisation et éviter le plus possible qu'elle ne soit victime d'une attaque.
 ## Proposition et détail des solutions d'hébergement 
