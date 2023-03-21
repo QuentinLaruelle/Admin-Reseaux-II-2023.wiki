@@ -11,7 +11,7 @@
 ![Screenshot (8)](https://user-images.githubusercontent.com/71380161/226399226-0086e5c2-9029-4638-9c35-037a0a0567fc.png)
 
 ### Justification  
-Nous avons choisi ce schéma réseau pour pouvoir répondre au mieux aux consignes du projet. Nous isolons l'espace de travail local et cloud d'Internet avec un pare-feu pour sécuriser au mieux l'environnement de travail des employés et l'entreprise WoodyToys. La base de données est isolée pour augmenter sa sécurisation et éviter le plus possible qu'elle ne soit victime d'une attaque.
+Nous avons choisi ce schéma réseau pour pouvoir répondre au mieux aux consignes du projet. Nous isolons l'espace de travail local et cloud d'Internet avec un pare-feu pour sécuriser au mieux l'environnement de travail des employés et l'entreprise WoodyToys. La base de données est isolée pour augmenter sa sécurisation et éviter le plus possible qu'elle ne soit victime d'une attaque. Le VPN est présent pour permettre à chaque pc client de se connecter aux containers. C'est une mesure de sécurité supplémentaire pour éviter une connexion non-souhaitée.
 ## Proposition et détail des solutions d'hébergement 
 ### Détermination des critères de choix en regard des besoins.  
 - Il nous faut un service accessible en tant que particulier.  
