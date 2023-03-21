@@ -46,12 +46,12 @@ Voici quelque critère basés sur les demandes de l'entreprise :
 ## Identifications des solutions possible et tableau comparatif
 ### Service utilisant SMTP¹
 
-Service| Base de Données | Mise à jour | Linux/Unix | Windows | SSL/TLS
--- | -- | -- | -- | -- | --
-[Postfix](https://fr.wikipedia.org/wiki/Postfix) | Oui | 21/01/2023 | Oui | Non | Oui
-[Exim](https://fr.wikipedia.org/wiki/Exim) | Non | 08/10/2021 | Oui | Non | Oui
-[Zimbra](https://fr.wikipedia.org/wiki/Zimbra) | Non | 21/09/2022 | Oui | Oui | Oui
-[Mailu](https://github.com/Mailu/Mailu/blob/master/README.md) | N/A | 29/12/2021 | Oui | Non | Oui
+Service| Base de Données | Mise à jour | Linux/Unix | Windows | SSL/TLS | Compatibilité Docker
+-- | -- | -- | -- | -- | -- | --
+[Postfix](https://fr.wikipedia.org/wiki/Postfix) | Oui | 21/01/2023 | Oui | Non | Oui | Non
+[Exim](https://fr.wikipedia.org/wiki/Exim) | Non | 08/10/2021 | Oui | Non | Oui | Non
+[Zimbra](https://fr.wikipedia.org/wiki/Zimbra) | Non | 21/09/2022 | Oui | Oui | Oui | Non
+[Mailu](https://github.com/Mailu/Mailu/blob/master/README.md) | N/A | 29/12/2021 | Oui | Non | Oui | Oui
 
 Il existe bien évidemment beaucoup plus de services utilisant SMTP mais seuls ces 4 services ont été retenus en fonction des demandes du client.
 
@@ -67,7 +67,7 @@ Il existe bien évidemment beaucoup plus de services utilisant SMTP mais seuls c
 
 Service| IMAP | POP | Linux/Unix | Windows | SSL/TLS
 -- | -- | -- | -- | -- | --
-[Doveco](https://fr.wikipedia.org/wiki/Dovecot#cite_note-3) | Oui | Oui | Oui | Non | Oui
+[Dovecot](https://fr.wikipedia.org/wiki/Dovecot#cite_note-3) | Oui | Oui | Oui | Non | Oui
 [Fetchmail](https://fr.wikipedia.org/wiki/Fetchmail) | Oui | Oui | Oui | Non | Oui
 [Mutt](https://fr.wikipedia.org/wiki/Mutt) | Oui | Oui | Oui | Non | Oui
 [Cyrus IMAP](https://www.cyrusimap.org/) | Oui | Oui | Oui | Non | Oui
