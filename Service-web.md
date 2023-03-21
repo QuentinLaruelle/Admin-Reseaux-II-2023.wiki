@@ -28,7 +28,13 @@
 - Il nous faut un site proof of concept composé de pages web très simples qui utilise les technologies citées plus haut. 
 
 ### Comparaison
+- Le tableau si dessous vous permet de voir pourquoi nous avons choisi MySQL grâce à différente comparaison.
+1.Le prix (un critère très important pour les société).
+2.Vitesse de traitement (critère important pour une bonne réactivité du site pour les client)
+3.Les technologies supporter (point très important selon les critère imposer) 
+-Il permet aussi au client de pouvoir se faire sa propre idée sur les technologies que nous avons choisi
 
+## Tableau
 
 | Critères | Maria DB              | MySQL                 | Oracle   | MongoDB |
 |----------|-----------------------|-----------------------|----------|---------|
@@ -38,25 +44,22 @@
 | Langages de programmation pris en charge | SQL, PHP, Python, JS | SQL, PHP, Python, C, .NET, (utilise Node.js pour interagir avec le js) |SQL, PHP, Python, JavaScript |JavaScript, Python, PHP, (n'utilise pas SQL) |
 |développement durable | ✔ | ✔ | ✔ | ✔ |
 |Lien entre les services Web | ✔ | ✔ | ✔ | ✔ |
-
-## Serveur Web utilisé
-
-- Nous utilisons Heroku car il est gratuit, facile d'apprentissage prend en charge les langages imposée par le client.   
+|type de base de données| relationnelle  | relationnelle  | relationnelle  | NoSQL |
+|Vitesse de traitement | performances élevées en termes de vitesse de traitement des requêtes | offrir des performances élevées en termes de vitesse de traitement des requêtes | offrir des performances élevées en termes de vitesse de traitement des requêtes | offrir des performances élevées en termes de vitesse de traitement des requêtes |
 
 ## Choix effectué
 
 ### Présentation du choix et justification de la solution utilisé
 
-Nous avons décidez d'utiliser Maria DB et Docker.
+Nous avons décidez d'utiliser MySQL et Docker.
 
 - Une documentation riche et mise à jour régulièrement.
 - Docker le client (dans le cadre du projet) nos oblige à utiliser cette technologie.
-- Maria DB compatible avec toutes nos technologies, open Source (gratuit), développement durable, suffisant pour notre projet.
+- MySQL compatible avec toutes nos technologies, open Source (gratuit), développement durable, suffisant pour notre projet.
 - Le client n'as pas besoin d'un site pousser donc les technologies peuvent être très basiques tout comme le code demander.
 
 ## Bibliographie
 
-- Source pour Heroku : https://www.heroku.com/free
 - Différences entre MariaDB et MySQL : https://mariadb.com/kb/en/mariadb-vs-mysql-compatibility/
 - Différences entre MariaDB et Apache : https://mariadb.com/kb/en/comparison-of-mariadb-and-apache-web-server/
 - Exemples de SGBDR : https://www.softwaretestinghelp.com/types-of-database-management-systems/
