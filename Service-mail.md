@@ -46,7 +46,7 @@ Voici quelque critère basés sur les demandes de l'entreprise :
 ## Identifications des solutions possible et tableau comparatif
 ### Service utilisant SMTP¹
 
-Service| Base de Données | Mise à jour | Linux/Unix | Windows | SSL/TLS | Compatibilité Docker
+Service| Base de Données | Mise à jour | Linux/Unix | Windows | SSL/TLS | Environnement Docker
 -- | -- | -- | -- | -- | -- | --
 [Postfix](https://fr.wikipedia.org/wiki/Postfix) | Oui | 21/01/2023 | Oui | Non | Oui | Non
 [Exim](https://fr.wikipedia.org/wiki/Exim) | Non | 08/10/2021 | Oui | Non | Oui | Non
