@@ -18,7 +18,13 @@ Nous parlons ici de DNSSEC parce que c'est un système de sécurisation qui couv
 Malheureusement DNSSEC ne couvre pas tous les risques liés aux attaques.  
 - Bien que certaines failles soient comblées par DNSSEC. Sur un serveur mal configuré qui laisse le transfert de zones non-autorisés se faire. DNSSEC ne peut pas complètement empêcher du cache poisonning puisque toutes les données peuvent être accédées par le pirate.  
 - DNSSEC ne protège pas contre les attaques de type "man-in-the-middle".   
-- DNSSEC n'empêche pas entièrement les attaques d'empoisonnement de cache. Il les rend plus difficiles avec son système de clefs mais ça ne rend pas pour autant le système inviolable.
+- DNSSEC n'empêche pas entièrement les attaques d'empoisonnement de cache. Il les rend plus difficiles avec son système de clefs mais ça ne rend pas pour autant le système inviolable.  
+  
+| Menace | Probabilité | Impact | Estimation du risque | Contre-mesure |  
+| ------ | ----------- | ------ | -------------------- | ------------- |  
+| Attaque DDOS | élevée | élevé | élevé | diminuer le TTL des requêtes |  
+| Cache Poisonning | moyenne | moyen | bas | régulièrement réinitialiser le cache du serveur |  
+| DNS tunneling | basse | bas | bas | maintenance régulière du site et des requêtes qu'il fait |
  
 
 
