@@ -13,7 +13,7 @@ Il existe plusieurs types d'attaques possibles contre un DNS public. En voici de
 - Utiliser DNSSEC pour signer les paquets et les configurations avec des clefs KSK et ZSK.  
 - Maintenir le serveur DNS pour vérifier qu'il n'y ai pas de mauvaise redirection.
 ## Choix des contre-mesures et justification.  
-Nous parlons ici de DNSSEC parce que c'est un système de sécurisation qui couvre un grand nombre de menaces et qui est le plus adapté à notre mise en service dans le cadre de ce projet. DNSSEC est aussi un système qui permet d'avoir un niveau de sécurité assez élevé tout en restant accessible à des étudiants comme nous.
+Nous utilisons ici de DNSSEC parce que c'est un système de sécurisation qui couvre un grand nombre de menaces et qui est le plus adapté à notre mise en service dans le cadre de ce projet. DNSSEC est aussi un système qui permet d'avoir un niveau de sécurité assez élevé tout en restant accessible à des étudiants comme nous.
 ## Identification des risques résiduels.  
 Malheureusement DNSSEC ne couvre pas tous les risques liés aux attaques.  
 - Bien que certaines failles soient comblées par DNSSEC. Sur un serveur mal configuré qui laisse le transfert de zones non-autorisés se faire. DNSSEC ne peut pas complètement empêcher du cache poisonning puisque toutes les données peuvent être accédées par le pirate.  
