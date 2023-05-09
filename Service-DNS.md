@@ -24,7 +24,8 @@ Malheureusement DNSSEC ne couvre pas tous les risques liés aux attaques.
 | ------ | ----------- | ------ | -------------------- | ------------- |  
 | Attaque DDOS | élevée | élevé | élevé | diminuer le TTL des requêtes |  
 | Cache Poisonning | moyenne | moyen | bas | régulièrement réinitialiser le cache du serveur |  
-| DNS tunneling | basse | bas | bas | maintenance régulière du site et des requêtes qu'il fait |
+| DNS tunneling | basse | bas | bas | maintenance régulière du site et des requêtes qu'il fait |  
+| man-in-the-middle | moyenne | bas | bas | mettre en place DNSSEC |
  
 
 
