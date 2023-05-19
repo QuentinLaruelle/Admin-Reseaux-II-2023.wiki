@@ -21,5 +21,6 @@ Attaque DoS | Moyenne | Fort | Elevé | Les pare-feux et les répartiteurs de ch
 Attaque de spoofing DNS | Faible-Moyenne | Fort | Moyen | Configurer le serveur DNS pour qu'il ne résolve directement que les noms des machines du domaine sur lequel il a autorité
 Attaque par cache poisoning | Faible-Moyenne | Moyen | Moyen | Utilisation d'un DNSSEC
 Vulnérabilités du service d'exploitation | Faible | Moyen | Moyen | Mise à jour de l'OS
+Attaque DDoS | Elevé | Fort | Elevé | identique à l'attaque DoS 
 
 
