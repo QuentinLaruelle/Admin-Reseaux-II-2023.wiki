@@ -17,6 +17,6 @@ Menace| Probabilité | Impact | Estimation du risque | Contre-mesure
 
 Menace | Probabilité | Impact | Estimation du risque | Contre-mesure
 -- | -- | -- | -- | -- 
-Attaque DoS | Moyenne | Élevé | Les pare-feux et les répartiteurs de charge peuvent contribuer à absorber certaines attaques DDoS
+Attaque DoS | Moyenne | Fort | Elevé | Les pare-feux et les répartiteurs de charge peuvent contribuer à absorber certaines attaques DDoS
 
 
