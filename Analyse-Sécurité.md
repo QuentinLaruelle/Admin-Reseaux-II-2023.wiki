@@ -14,7 +14,7 @@ Il y a plusieurs mode d'opération possible utilisé par des personnes malveilla
 * **Vulnérabilités du service d'exploitation** même si celles-ci sont rare il est parfois possible que certains OS possèdent des failles de sécurité 
 Menace| Probabilité | Impact | Estimation du risque | Contre-mesure 
 * **Attaque DDoS** : même principe que pour l'attaque DoS mais avec plusieurs machines souvent des machines infectées ditent Zombies
-
+Menace | Probabilité | Impact | Estimation du risque | Contre-mesure
 -- | -- | -- | -- | -- 
 Attaque DoS | Moyenne | Élevé | Les pare-feux et les répartiteurs de charge peuvent contribuer à absorber certaines attaques DDoS
 
