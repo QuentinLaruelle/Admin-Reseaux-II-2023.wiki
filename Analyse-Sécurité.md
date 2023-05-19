@@ -24,7 +24,7 @@ Vulnérabilités du service d'exploitation | Faible | Moyen | Moyen | Mise à jo
 Attaque DDoS | Elevé | Fort | Elevé | identique à l'attaque DoS 
 
 L'autres moyen souvent utilisé est de s'en prendre directement à la faille qui est la plus susceptible d'être un danger pour l'entreprise qui est tout simplement l'humain. Plusieurs méthodes sont utilisées qu'elles soient physique ou par le billet de mail tel que : 
-***Attaque par spam** : qui consistent a envoyer de façon massif des courriels indésirables de le but de d'avoir un impact important sur la bande passante mais aussi sur la mémoire des serveurs et sur la taille des mailboxes. Pour se faire l'intru va recourir à plusieurs méthodes pour se procurrer un grand nombre de mail comme **Le spoofing** qui a pour but d'utilisé des boites mail piraté pour éviter d'être détecté par les logiciels qui filtre les spams
+* **Attaque par spam** : qui consistent a envoyer de façon massif des courriels indésirables de le but de d'avoir un impact important sur la bande passante mais aussi sur la mémoire des serveurs et sur la taille des mailboxes. Pour se faire l'intru va recourir à plusieurs méthodes pour se procurrer un grand nombre de mail comme **Le spoofing** qui a pour but d'utilisé des boites mail piraté pour éviter d'être détecté par les logiciels qui filtre les spams
 
 
 
