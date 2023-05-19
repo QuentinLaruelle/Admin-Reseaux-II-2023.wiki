@@ -14,9 +14,8 @@ Il y a plusieurs mode d'opération possible utilisé par des personnes malveilla
 * **Vulnérabilités du service d'exploitation** même si celles-ci sont rare il est parfois possible que certains OS possèdent des failles de sécurité 
 Menace| Probabilité | Impact | Estimation du risque | Contre-mesure 
 * **Attaque DDoS** : même principe que pour l'attaque DoS mais avec plusieurs machines souvent des machines infectées ditent Zombies
+
 -- | -- | -- | -- | -- 
 Attaque DoS | Moyenne | Élevé | Les pare-feux et les répartiteurs de charge peuvent contribuer à absorber certaines attaques DDoS
-[Exim](https://fr.wikipedia.org/wiki/Exim) | Non | 08/10/2021 | Oui | Non | Oui | Non
-[Zimbra](https://fr.wikipedia.org/wiki/Zimbra) | Non | 21/09/2022 | Oui | Oui | Oui | Non
-[Mailu](https://github.com/Mailu/Mailu/blob/master/README.md) | N/A | 29/12/2021 | Oui | Non | Oui | Oui
+
 
