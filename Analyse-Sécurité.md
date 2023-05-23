@@ -26,6 +26,10 @@ Attaque DDoS | Elevé | Fort | Elevé | identique à l'attaque DoS
 L'autres moyen souvent utilisé est de s'en prendre directement à la faille qui est la plus susceptible d'être un danger pour l'entreprise qui est tout simplement l'humain. Plusieurs méthodes sont utilisées qu'elles soient physique ou par le billet de mail tel que : 
 * **Attaque par spam** qui consistent a envoyer de façon massif des courriels indésirables de le but de d'avoir un impact important sur la bande passante mais aussi sur la mémoire des serveurs et sur la taille des mailboxes. Pour se faire l'intru va recourir à plusieurs méthodes pour se procurrer un grand nombre de mail comme **Le spoofing** qui a pour but d'utilisé des boites mail piraté pour éviter d'être détecté par les logiciels qui filtre les spams
 * **Le phishing** très répandu de nos jours et qui fais de nombreuses victimes, En 2022 l'US-based IC3 a reçu plus de 300 497 plaintes et pour un total de 2.7 milliards d'euro. Il a pour but de soutirer des informations sensibles (mot de passe,numéro banquaire,etc) en se faisant passer pour des mails officiel (livraison de colis,facture,reçu banquaire,etc)
+* **Attaque physique** même si elles restent un peu plus rare les attaques physique peuvent causer de lourd dégats à une entreprise, Le principe est qu'une personne mal intentionné s'introduise physiquement dans l'entreprise afin de dérober des informations importants ou encore parfois de saccager les systèmes de l'entreprise comme leur serveur, des données,etc.
+* **Attaque par malware** peut être ravageur pour l'entreprise car l'attaquant possèdera le total controle d'un ordinnateur de l'entreprise. Pour le mettre en place l'attaquant va insérer des fichiers malveillant tel que des fichiers exécutable
+ 
+ 
 
 
 
