@@ -48,3 +48,5 @@ Pour contrer le spam et le phishing il faut mettre en place **DMARC** qui utilis
 Pour les attaques DDoS il en existe deux type **volumétriques** (envoi d'une énorme quantité de données sur votre réseau) et **non volumétriques** (attaques de systèmes ou d'applications spécifiques) à savoir qu'il est beaucoup plus difficile de se protéger de l'attaque DDoS que de l'attaque DoS. Deux solutions possible pour le contrer: 
 * Avoir une architecture composée de plusieurs serveurs offrant le même service au client afin de répartir les points d’accès aux services et offres. En cas d’attaque, les clients subissent un ralentissement, plus acceptable qu’un arrêt de service
 * Mettre en place un serveur tampon, appelé « cleaning center » pour filtrer et nettoyer le trafic de manière à ce que les menaces n’affectent pas le serveur
+  
+Pour finir avec **la Disponnibilité du service** il faudra vérifier auprès du service si celui-ci a connu de gros problème dans le passé comme des indisponnibilités ou de grosse failles de sécurité. 
