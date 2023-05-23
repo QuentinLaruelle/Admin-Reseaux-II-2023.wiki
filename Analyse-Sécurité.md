@@ -40,9 +40,6 @@ Le phishing | Fort | Fort | Elevé | Comme pour les attaques spam
 Disponnibilité du service | Faible | Fort | Fort | Se renseigner sur le service utilisé et ses manière de se sécuriser
 Attaque par malware | Moyenne | Fort | Fort | Mettre en place des filtres sur différents niveaux (MUA,MTA,MDA,etc)
 Intercepter des mails | Moyenne | Moyenne | Fort | Mettre en place des chiffrements bout à bout tel que (S-MIME et PGP)
- 
 
-
-
-
-
+## Les menaces à prendre en compte impérativement
+En résumé les menaces a prendre absolument en compte sont **Attaque par spam**, **Le phishing**, **Attaque DDoS** et **La Disponnibilité du service** pour contrer le spam et le phishing il faut mettre en place **DMARC** qui utilise lui même le protocole **SPF** qui sert à vérifier si l'e-mail est envoyé par un expéditeur autorisé. Il utilise aussi le protocol **DKIM** qui permet de vérifier les si l'e-mail a été signé par le même domaine qui celui d'où il a été envoyé.
