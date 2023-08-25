@@ -9,7 +9,7 @@ Nous avons décomposé notre structure interne comme ceci :
      * 📄 named.conf
      * 📄 woodytoys.lab
      * 📄 woodytoys.lab.reverse 
-* 📁 zone web
+* 📁 [zone web](https://github.com/QuentinLaruelle/Admin-Reseaux-II-2023/wiki/Intranet/_edit#zone-web)
      * 📁 html
           * 📄 index.php
      * 🐋 Dockerfile
