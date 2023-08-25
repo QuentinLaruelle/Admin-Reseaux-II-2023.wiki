@@ -28,6 +28,10 @@ Dans le cas du mail par exemple il est important d'avoir une facilité à pouvoi
 
 Pour ce faire il faut ajouter un utilisateur à l'aide de la commande `adduser` et il faut bien évidemment y mettre un mot de passe avec `passwd`
 
+**Et Pour les mises à jour ?**
+
+En ce qui concerne les mises à jour tel que par exemple les images utilisées dans le Dockerfile, elles seront automatiquement mises à jour grâce à la commande `FROM ...:latest` écrite dans le Dockerfile et pour les différents utilitaires (telnet,mutt,ping,etc) installé sur le conteneur direct on va bien évidemment utiliser la commande `RUN apt -y update`
+
 
 ### Zone resolver
 
@@ -36,6 +40,10 @@ C'est tout simplement le résolveur de l'entreprise contenant un fichier named.c
 ### Zone web 
 
 Il fonction en apache2 ainsi qu'avec un peu de php pour communiquer avec la base de données. La racine du site web se trouve dans le fichier html.
+
+### Troobleshooting comment ça se passe ?
+
+Il sera possible de consulter les logs des différents outils utilisés, comment par exemple pour l'utilisation de docker en particulier les containers avec l'aide de la commande `docker logs [identifiant du conteneur]` ou encore pour Apache avec la commande `tail -n (nombre de ligne) /var/log/apache2/access.log`
 
 
  
