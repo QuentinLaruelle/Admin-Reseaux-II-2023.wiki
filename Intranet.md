@@ -28,7 +28,7 @@ C'est tout simplement le résolveur de l'entreprise contenant un fichier named.c
 
 ### Zone web 
 
-Il fonction en apache2 ainsi qu'avec un peu de php pour communiquer avec la bdd. La racine du site web se trouve dans le fichier html.
+Il fonction en apache2 ainsi qu'avec un peu de php pour communiquer avec la base de données. La racine du site web se trouve dans le fichier html.
 
 
  
