@@ -1,14 +1,20 @@
 # Décomposition de l'architecture de l'intranet
 Nous avons décomposé notre structure interne comme ceci : 
-* 📁 utilisateur1
+* 📁 zone utilisateur1
      * 🐋 Dockerfile
-* 📁 utilisateur2
+* 📁 zone utilisateur2
      * 🐋 Dockerfile
-* 📁 resolver
+* 📁 zone resolver
      * 🐋 Dockerfile
      * 📄 named.conf
      * 📄 woodytoys.lab
      * 📄 woodytoys.lab.reverse 
-* 📁 
+* 📁 zone web
+     * 📁 html
+          * 📄 index.php
+     * 🐋 Dockerfile
+     * 📄 php.ini
+* 🐋 docker-compose.yml
+ 
 
     
