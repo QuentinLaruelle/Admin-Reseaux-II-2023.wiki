@@ -26,6 +26,8 @@ Ils vont servir à interpréter les différents utilisateurs qui pourraient êtr
 
 Dans le cas du mail par exemple il est important d'avoir une facilité à pouvoir ajouter et retirer des utilisateurs car dans le cas où un employé venait à quitter l'entreprise il est de nécessaire que ce dernier n'est plus accès aux mails de l'entreprise pour éviter un faille potentielle de sécurité car il pourrait utiliser l'email de l'entreprise à des fins maveillantes.
 
+Pour ce faire il faut ajouter un utilisateur à l'aide de la commande `adduser` et il faut bien évidemment y mettre un mot de passe avec `passwd`
+
 
 ### Zone resolver
 
