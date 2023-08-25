@@ -1,8 +1,8 @@
 # Décomposition de l'architecture de l'intranet
 Nous avons décomposé notre structure interne comme ceci : 
-* 📁 [zone ](https://github.com/QuentinLaruelle/Admin-Reseaux-II-2023/wiki/Intranet#zone-utilisateur1-et-utilisateur2)
+* 📁 [zone utilisateur1](https://github.com/QuentinLaruelle/Admin-Reseaux-II-2023/wiki/Intranet#zone-utilisateur1-et-utilisateur2)
      * 🐋 Dockerfile
-* 📁 zone utilisateur2
+* 📁 [zone utilisateur2](https://github.com/QuentinLaruelle/Admin-Reseaux-II-2023/wiki/Intranet#zone-utilisateur1-et-utilisateur2)
      * 🐋 Dockerfile
 * 📁 zone resolver
      * 🐋 Dockerfile
