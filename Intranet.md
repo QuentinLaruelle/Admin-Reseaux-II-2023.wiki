@@ -15,6 +15,17 @@ Nous avons décomposé notre structure interne comme ceci :
      * 🐋 Dockerfile
      * 📄 php.ini
 * 🐋 docker-compose.yml
+
+## Description des différentes zones
+
+### Zone utilisateur1 et utilisateur2
+
+Ils vont servir à interpréter les différents utilisateurs qui pourraient être sur le réseau interne de l'entreprise. Ils possèdent le nom toto pour utilisateur1 et tutu pour l'utilisateur2. Ils sont tout les deux des machines Ubuntu possèdant différents utilitaires comme links, telnet, ping, etc
+
+### Zone resolver
+
+C'est tout simplement le résolveur de l'entreprise contenant un fichier named.conf qui sert de configuration, il possède aussi le fichier de zone et le reverse de woodytoys.lab et bien évidemment son Dockerfile qui permet de d'avoir  les instructions nécessaires à la création d'une image de conteneur. 
+
  
 
     
