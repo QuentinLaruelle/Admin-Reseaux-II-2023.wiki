@@ -4,7 +4,7 @@ Nous avons décomposé notre structure interne comme ceci :
      * 🐋 Dockerfile
 * 📁 [zone utilisateur2](https://github.com/QuentinLaruelle/Admin-Reseaux-II-2023/wiki/Intranet#zone-utilisateur1-et-utilisateur2)
      * 🐋 Dockerfile
-* 📁 zone resolver
+* 📁 [zone resolver](https://github.com/QuentinLaruelle/Admin-Reseaux-II-2023/wiki/Intranet#zone-resolver)
      * 🐋 Dockerfile
      * 📄 named.conf
      * 📄 woodytoys.lab
