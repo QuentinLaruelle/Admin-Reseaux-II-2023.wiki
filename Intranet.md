@@ -26,6 +26,11 @@ Ils vont servir à interpréter les différents utilisateurs qui pourraient êtr
 
 C'est tout simplement le résolveur de l'entreprise contenant un fichier named.conf qui sert de configuration, il possède aussi le fichier de zone et le reverse de woodytoys.lab et bien évidemment son Dockerfile qui permet de d'avoir  les instructions nécessaires à la création d'une image de conteneur. 
 
+### Zone web 
+
+Il fonction en apache2 ainsi qu'avec un peu de php pour communiquer avec la bdd. La racine du site web se trouve dans le fichier html.
+
+
  
 
     
